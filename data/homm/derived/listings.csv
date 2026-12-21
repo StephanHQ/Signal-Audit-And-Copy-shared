@@ -1,0 +1,398 @@
+instrument,currency_in_table,name,rows,first_issue,last_issue,symbol,currency_used,scale,matched,compared,how,tried
+AT0000A1XML2,EUR,100-jährige Österreich Anleihe,4,2024-06,2024-10,,,,,,no market data,
+AT0000A1XML2,USD,100-jährige Österreich Anleihe 30 Year US-T Govt. Note,4,2024-03,2024-08,,,,,,no market data,
+AU000000ANN9,AUD,Ansell Ltd.,2,2021-12,2022-01,ANN.AX,AUD,1.0,2,2,the ISIN's listing,ANN.AX in AUD: 2/2
+AU000000AZJ1,AUD,Aurizon Holdings Ltd,1,2021-10,2021-10,AZJ.AX,AUD,1.0,1,1,the ISIN's listing,AZJ.AX in AUD: 1/1
+AU000000CUV3,AUD,Clinuvel Pharmaceuticals Ltd,76,2020-07,2026-10,CUV.AX,AUD,1.0,73,76,the ISIN's listing,CUV.AX in AUD: 73/76
+BE0003816338,EUR,Euronav NV,3,2023-07,2023-09,CMBT.BR,EUR,1.0,3,3,the ISIN's listing,CMBT.BR in EUR: 3/3
+BE0974293251,EUR,Anheuser-Busch Inbev,4,2020-07,2020-10,ABI.BR,EUR,1.0,4,4,the ISIN's listing,ABI.BR in EUR: 4/4
+BMG210901242,HKD,China Water Affairs Group,18,2021-03,2025-03,0855.HK,HKD,1.0,18,18,the ISIN's listing,0855.HK in HKD: 18/18
+BRGGBRACNPR8,USD,Gerdau SA,2,2023-02,2023-03,GGBR4.SA,USD,1.0,2,2,the ISIN's listing,GGBR4.SA in USD: 2/2
+CA07380N1042,CAD,Bear Creek Mining Corp.,2,2020-08,2020-09,,,,,,no listing matches his prices,B.V in CAD: 0/2; BCML in CAD: 0/2; BCMRF in CAD: 0/2; BCM.AX in CAD: 0/2; BCML in USD: 0/2; BCMRF in USD: 0/2; BCM.AX in AUD: 0/2
+CA11284V1058,USD,Brookfield Renewable Corp,4,2024-07,2024-10,BEPC.TO,USD,1.0,4,4,the ISIN's listing,BEPC.TO in USD: 4/4
+CA13321L1085,CAD,Cameco Corp.,21,2020-07,2022-08,CCO.TO,CAD,1.0,17,21,the ISIN's listing,CCO.TO in CAD: 17/21
+CA14116K1075,CAD,Carbon Streaming Corp,5,2021-09,2022-01,NETZ.NE,CAD,1.0,5,5,the ISIN's listing,NETZ.NE in CAD: 5/5
+CA14116K4046,CAD,Carbon Streaming Corp.,1,2022-02,2022-02,OFSTF,CAD,1.0,1,1,the ISIN's listing,OFSTF in CAD: 1/1
+CA29250N1050,CAD,Enbridge Inc.,31,2024-04,2026-10,ENB.TO,CAD,1.0,31,31,the ISIN's listing,ENB.TO in CAD: 31/31
+CA32076V1031,USD,First Majestic Silver Corp.,18,2020-07,2022-06,AG.TO,USD,1.0,17,18,the ISIN's listing,AG.TO in USD: 17/18
+CA3499151080,CAD,Fortuna Silver Mines Inc.,13,2020-11,2021-11,FSM,CAD,1.0,10,13,found by name (fortuna silver),FSM in CAD: 10/13
+CA38149A1093,CAD,GoldMoney Inc.,56,2020-07,2025-02,XAU.TO,CAD,1.0,53,56,the ISIN's listing,XAU.TO in CAD: 53/56
+CA63010G1000,CAD,NanoXplore Inc.,3,2023-06,2023-08,GRA.TO,CAD,1.0,2,3,the ISIN's listing,GRA.TO in CAD: 2/3
+CA75624R1082,CAD,Reconnaissance Energy Africa,7,2021-07,2022-01,RECO.V,CAD,1.0,5,7,the ISIN's listing,RECO.V in CAD: 5/7
+CA7852461093,CAD,Sabina Gold & Silver,2,2020-08,2020-09,,,,,,no listing matches his prices,SBB in CAD: 0/2; SBB-B.ST in CAD: 0/2; SBB-D.ST in CAD: 0/2; SBB in USD: 0/2; SBB-B.ST in SEK: 0/2; SBB-D.ST in SEK: 0/2
+CA85210A1049,CAD,Sprott Physical Uranium Trust,10,2021-09,2022-06,U-UN.TO,CAD,1.0,10,10,the ISIN's listing,U-UN.TO in CAD: 10/10
+CA8787422044,CAD,Teck Resources Ltd,12,2021-07,2022-06,TECK-B.TO,CAD,1.0,11,12,the ISIN's listing,TECK-B.TO in CAD: 11/12
+CH0011178255,CHF,TX Group AG,1,2025-02,2025-02,TXGN.SW,CHF,1.0,1,1,the ISIN's listing,TXGN.SW in CHF: 1/1
+CH0012005267,CHF,Novartis AG,43,2022-11,2026-10,NOVN.SW,CHF,1.0,31,43,the ISIN's listing,NOVN.SW in CHF: 31/43
+CH0012032048,CHF,Roche Holding AG,23,2023-10,2026-03,ROP.SW,CHF,1.0,23,23,found by name (Roche Holding AG),ROP.SW in CHF: 23/23; RO.SW in CHF: 2/23; RHHBY in CHF: 0/23; RHHVF in CHF: 21/23
+CH0023405456,CHF,Avolta AG,7,2020-09,2026-06,AVOL.SW,CHF,1.0,6,7,the ISIN's listing,AVOL.SW in CHF: 6/7
+CH0027148649,CHF,Santhera Pharmaceuticals,23,2020-07,2022-05,SANN.SW,CHF,1.0,21,23,the ISIN's listing,SANN.SW in CHF: 21/23
+CH0038863350,CHF,Nestle SA,15,2025-08,2026-10,NESN.SW,CHF,1.0,15,15,the ISIN's listing,NESN.SW in CHF: 15/15
+CH0126881561,CHF,Swiss Re AG,1,2024-09,2024-09,SREN.SW,CHF,1.0,1,1,the ISIN's listing,SREN.SW in CHF: 1/1
+CH0183135992,EUR,ZKB Silver ETF Inh. AA EO,1,2020-07,2020-07,,,,,,no market data,
+CH0334081137,USD,CRISPR Therapeutics AG,2,2021-10,2021-11,CRSP,USD,1.0,2,2,the ISIN's listing,CRSP in USD: 2/2
+CH1243598427,CHF,Sandoz AG,10,2023-10,2024-07,SDZ.SW,CHF,1.0,10,10,the ISIN's listing,SDZ.SW in CHF: 10/10
+CH1300646267,USD,Bunge Global SA,1,2026-07,2026-07,BG,USD,1.0,1,1,the ISIN's listing,BG in USD: 1/1
+CNE100000296,HKD,BYD Co Ltd.,2,2025-07,2025-08,1211.HK,HKD,1.0,2,2,the ISIN's listing,1211.HK in HKD: 2/2
+CNE1000007Z2,HKD,China Railway Group Ltd.,13,2021-02,2022-02,0390.HK,HKD,1.0,13,13,the ISIN's listing,0390.HK in HKD: 13/13
+CS0008418869,EUR,Philip Morris CR,76,2020-07,2026-10,TABAK.PR,EUR,1.0,73,76,the ISIN's listing,TABAK.PR in EUR: 73/76
+DE0002635307,EUR,iShares STOXX Europe 600 UCITS ETF (DE),2,2022-12,2023-01,EXSA.DE,EUR,1.0,2,2,the ISIN's listing,EXSA.DE in EUR: 2/2
+DE0005140008,EUR,Deutsche Bank AG,24,2020-07,2023-01,DBK.DE,EUR,1.0,23,24,the ISIN's listing,DBK.DE in EUR: 23/24
+DE0005439004,EUR,Continental AG,10,2024-10,2026-10,CON.DE,EUR,1.0,8,10,the ISIN's listing,CON.DE in EUR: 8/10
+DE0005470405,EUR,Lanxess AG,3,2026-08,2026-10,LXS.DE,EUR,1.0,3,3,the ISIN's listing,LXS.DE in EUR: 3/3
+DE0005565204,EUR,Dürr AG,2,2020-07,2020-08,DUE.DE,EUR,1.0,2,2,the ISIN's listing,DUE.DE in EUR: 2/2
+DE0005773303,EUR,Fraport AG,4,2020-11,2022-06,FRA.DE,EUR,1.0,3,4,the ISIN's listing,FRA.DE in EUR: 3/4
+DE0005933923,EUR,iShares MDAX UCITS ETF (DE),1,2025-04,2025-04,EXS3.DE,EUR,1.0,1,1,the ISIN's listing,EXS3.DE in EUR: 1/1
+DE0005933931,EUR,iShares Core DAX® UCITS ETF (DE),35,2023-01,2026-10,EXS1.DE,EUR,1.0,34,35,the ISIN's listing,EXS1.DE in EUR: 34/35
+DE0005933931,USD,iShares Core DAX® UCITS ETF (DE,1,2022-12,2022-12,EXS1.DE,EUR,1.0,1,1,"the table says USD, its prices are in EUR",EXS1.DE in USD: 0/1; DAXEX.SW in USD: 0/1; EXS1.AS in USD: 0/1; EXS1D.XC in USD: 0/1; IVV in USD: 0/1; DGRO in USD: 0/1; HDV in USD: 0/1; AGG in USD: 0/1; EXS1.DE in EUR: 1/1
+DE0006047004,EUR,Heidelberg Materials AG,1,2025-02,2025-02,HEI.DE,EUR,1.0,1,1,the ISIN's listing,HEI.DE in EUR: 1/1
+DE0006070006,EUR,Hochtief AG,12,2021-07,2022-06,HOT.DE,EUR,1.0,12,12,the ISIN's listing,HOT.DE in EUR: 12/12
+DE0006231004,EUR,Infineon Technologies AG,1,2025-04,2025-04,IFX.DE,EUR,1.0,1,1,the ISIN's listing,IFX.DE in EUR: 1/1
+DE0006289309,EUR,Wertzerstörer iShares EURO STOXX Banks 30-15 UCITS ETF,12,2023-04,2024-03,EXX1.DE,EUR,1.0,12,12,the ISIN's listing,EXX1.DE in EUR: 12/12
+DE0006969603,EUR,Puma SE,5,2026-06,2026-10,PUM.DE,EUR,1.0,5,5,the ISIN's listing,PUM.DE in EUR: 5/5
+DE0007010803,EUR,Rational AG,2,2026-01,2026-02,RAA.DE,EUR,1.0,2,2,the ISIN's listing,RAA.DE in EUR: 2/2
+DE0007030009,EUR,Rheinmetall AG,5,2020-08,2023-01,RHM.DE,EUR,1.0,5,5,the ISIN's listing,RHM.DE in EUR: 5/5
+DE0007037129,USD,RWE AG,5,2024-03,2024-07,RWE.DE,EUR,1.0,5,5,"the table says USD, its prices are in EUR",RWE.DE in USD: 0/5; RWEOY in USD: 0/5; RWNFF in USD: 0/5; RWE.F in USD: 0/5; RWEM in USD: 0/5; RWE.DE in EUR: 5/5
+DE0007100000,EUR,Daimler,1,2020-07,2020-07,,,,,,no listing matches his prices,MBG.DE in EUR: 0/1
+DE0007164600,EUR,SAP SE,11,2020-11,2021-09,SAP.DE,EUR,1.0,11,11,the ISIN's listing,SAP.DE in EUR: 11/11
+DE0007480204,EUR,Deutsche EuroShop AG,14,2021-02,2022-03,DEQ.DE,EUR,1.0,12,14,the ISIN's listing,DEQ.DE in EUR: 12/14
+DE0007493991,EUR,Ströer SE & Co KGaA,26,2020-07,2022-08,SAX.DE,EUR,1.0,25,26,the ISIN's listing,SAX.DE in EUR: 25/26
+DE0007664005,EUR,Volkswagen AG,14,2023-05,2026-10,VOW.DE,EUR,1.0,14,14,the ISIN's listing,VOW.DE in EUR: 14/14
+DE0007856023,EUR,ElringKlinger AG,2,2020-10,2020-11,ZIL2.DE,EUR,1.0,1,2,the ISIN's listing,ZIL2.DE in EUR: 1/2
+DE000A0D9PT0,EUR,MTU Aero Engines AG,9,2020-12,2021-08,MTX.DE,EUR,1.0,9,9,the ISIN's listing,MTX.DE in EUR: 9/9
+DE000A0F5UJ7,EUR,STOXX Europe 600 Banks,10,2024-09,2025-07,EXV1.DE,EUR,1.0,10,10,the ISIN's listing,EXV1.DE in EUR: 10/10
+DE000A0H08K7,EUR,iShares STOXX Europe 600 Insurance ETF,13,2020-10,2022-01,EXH5.DE,EUR,1.0,13,13,the ISIN's listing,EXH5.DE in EUR: 13/13
+DE000A0H08K7,USD,iShares STOXX Europe 600 Insurance,1,2020-09,2020-09,EXH5.DE,EUR,1.0,1,1,"the table says USD, its prices are in EUR",EXH5.DE in USD: 0/1; EX32.VI in USD: 0/1; EXSA.DE in USD: 0/1; ISPA.DE in USD: 0/1; EXV1.DE in USD: 0/1; EXH5.DE in EUR: 1/1
+DE000A0H08Q4,EUR,iShares STOXX Europe 600 Technology UCITS ETF,1,2025-04,2025-04,EXV3.DE,EUR,1.0,1,1,the ISIN's listing,EXV3.DE in EUR: 1/1
+DE000A0KRJ10,EUR,WisdomTree Lean Hogs ETC,9,2020-10,2021-06,,,,,,no listing matches his prices,HOGS.MI in EUR: 0/9; HOGS.L in EUR: 0/9; HOGS.L in USD: 0/9
+DE000A0KRJ85,EUR,ETFs Sugar,4,2020-07,2020-10,,,,,,no market data,
+DE000A0KRJT2,EUR,WisdomTree Coffee ETC,12,2020-07,2021-07,,,,,,no listing matches his prices,3CFL.MI in EUR: 0/12; COFF.MI in EUR: 0/12; ECOF.MI in EUR: 0/12; LCFE.MI in EUR: 0/12
+DE000A0KRJV8,EUR,WisdomTree Corn,2,2020-09,2020-10,,,,,,no listing matches his prices,ECRN.MI in EUR: 0/2; LCOR.MI in EUR: 0/2; CORN.MI in EUR: 0/2; CORN.L in EUR: 0/2; CORN.L in USD: 0/2
+DE000A0N62G0,EUR,ETFS Physical Gold ETC,5,2020-07,2020-11,,,,,,no market data,
+DE000A0WMPJ6,EUR,Optionalitäten Aixtron SE,5,2023-06,2023-10,AIXA.DE,EUR,1.0,5,5,the ISIN's listing,AIXA.DE in EUR: 5/5
+DE000A14KEB5,EUR,Home SE,1,2020-07,2020-07,,,,,,no listing matches his prices,2FB.SG in EUR: 0/1; HLSQ in EUR: 0/1; HD in EUR: 0/1; NAIL in EUR: 0/1; FMCC in EUR: 0/1; HLSQ in USD: 0/1; HD in USD: 0/1; NAIL in USD: 0/1; FMCC in USD: 0/1
+DE000A2AAE06,EUR,Deutsche Wohnen SE,2,2020-07,2020-08,DWNI.DE,EUR,1.0,2,2,found by name (Deutsche Wohnen SE),DWNI.DE in EUR: 2/2; DWNI.SG in EUR: 2/2; DWNI.HA in EUR: 1/2
+DE000A2N4H07,EUR,Westwing Group,1,2020-07,2020-07,WEW.DE,EUR,1.0,1,1,the ISIN's listing,WEW.DE in EUR: 1/1
+DE000A2R4KF3,,Media and Games Invest Anleihe,11,2020-12,2021-10,,,,,,no listing matches his prices,GGME in ?: 0/11; SMEL.BO in ?: 0/11; FILME.BO in ?: 0/11; PNC.NS in ?: 0/11; GGME in USD: 0/11; SMEL.BO in INR: 0/11; FILME.BO in INR: 0/11; PNC.NS in INR: 0/11
+DE000A2R4KF3,EUR,Media and Games Invest - Anleihe,5,2020-07,2020-11,,,,,,no listing matches his prices,GGME in EUR: 0/5; SMEL.BO in EUR: 0/5; FILME.BO in EUR: 0/5; PNC.NS in EUR: 0/5; GGME in USD: 0/5; SMEL.BO in INR: 0/5; FILME.BO in INR: 0/5; PNC.NS in INR: 0/5
+DE000CBK1001,EUR,Commerzbank AG,4,2022-07,2022-12,CBK.DE,EUR,1.0,3,4,the ISIN's listing,CBK.DE in EUR: 3/4
+DE000DFJ5LV1,EUR,Mini-Future Short Open End WTI Crude Oil Future,2,2020-07,2020-08,,,,,,no market data,
+DE000ENAG999,EUR,E.ON SE,21,2020-10,2022-06,EOAN.DE,EUR,1.0,21,21,the ISIN's listing,EOAN.DE in EUR: 21/21
+DE000GC0X0E2,EUR,WM Company FX Fixing Mini Future EUR/USD,7,2020-09,2021-03,,,,,,no market data,
+DE000KSAG888,EUR,K+S AG,4,2026-07,2026-10,SDF.DE,EUR,1.0,4,4,the ISIN's listing,SDF.DE in EUR: 4/4
+DE000SHL1006,EUR,Siemens Healthineers AG,2,2026-01,2026-02,SHL.DE,EUR,1.0,2,2,the ISIN's listing,SHL.DE in EUR: 2/2
+DE000TRAT0N7,EUR,Traton SE,1,2020-08,2020-08,8TRA.DE,EUR,1.0,1,1,the ISIN's listing,8TRA.DE in EUR: 1/1
+DE000TUAG000,EUR,TUI AG,2,2021-08,2021-09,,,,,,no listing matches his prices,TUI1.DE in EUR: 0/2; TUI1.HA in EUR: 0/2; TUI1.F in EUR: 0/2; TUI1.DU in EUR: 0/2; TUIFF in EUR: 0/2; TUIFF in USD: 0/2
+DE000ZAL1111,EUR,Zalando SE,1,2020-07,2020-07,ZAL.DE,EUR,1.0,1,1,the ISIN's listing,ZAL.DE in EUR: 1/1
+DK0061539921,EUR,Vestas Wind Systems A/S,1,2024-07,2024-07,VWSB.DE,EUR,1.0,1,1,found by name (Vestas Wind Systems A/S),VWS.CO in EUR: 1/1; VWSB.DE in EUR: 1/1; VWSB.F in EUR: 1/1
+ES0105066007,EUR,Cellnex Telecom SA,12,2024-04,2026-03,CLNX.MC,EUR,1.0,12,12,the ISIN's listing,CLNX.MC in EUR: 12/12
+FR0000121147,EUR,Faurecia,3,2020-09,2020-11,FRVIA.PA,EUR,1.116583,3,3,"market prices x 1.117 (one fixed ratio in every month: ADR, unit or adjusted history)",FRVIA.PA in EUR: 0/3; FAU.DU in EUR: 0/3; FAU.MU in EUR: 0/3; FAU.SG in EUR: 0/3
+FR0000130577,EUR,Publicis Groupe S.A.,1,2023-01,2023-01,PUB.PA,EUR,1.0,1,1,the ISIN's listing,PUB.PA in EUR: 1/1
+FR0000131906,EUR,Renault SA,8,2026-03,2026-10,RNO.PA,EUR,1.0,8,8,the ISIN's listing,RNO.PA in EUR: 8/8
+FR0010010827,EUR,Lyxor FTSE MIB (DR) UCITS ETF,8,2023-08,2024-03,MIBX.L,EUR,1.0,8,8,another listing of the ISIN,MIBX.L in EUR: 8/8
+FR0011726835,EUR,Gaztransport & Technigaz SA,3,2026-08,2026-10,GTT.PA,EUR,1.0,3,3,the ISIN's listing,GTT.PA in EUR: 3/3
+FR0013326246,EUR,Unibail-Rodamco-Westfield SE,6,2025-07,2025-12,URW.PA,EUR,1.0,6,6,the ISIN's listing,URW.PA in EUR: 6/6
+GB0000811801,GBp,Barratt Redrow PLC,4,2025-07,2025-10,BTRW.L,GBp,1.0,4,4,the ISIN's listing,BTRW.L in GBp: 4/4
+GB0000904986,GBp,Bellway PLC,4,2025-07,2025-10,BWY.L,GBp,1.0,4,4,the ISIN's listing,BWY.L in GBp: 4/4
+GB0002875804,GBp,British American Tobacco p.l.c.,34,2024-01,2026-10,BATS.L,GBp,1.0,34,34,the ISIN's listing,BATS.L in GBp: 34/34
+GB0004544929,GBP,Imperial Brands Plc,13,2020-07,2021-08,IMB.L,GBp,1.0,11,13,"the table says GBP, its prices are in GBp",IMB.L in GBP: 0/13; IMBA.L in GBP: 0/13; IMBBY in GBP: 0/13; IMBBF in GBP: 0/13; ITB.DE in GBP: 0/13; IMB.L in GBp: 11/13
+GB0004544929,GBp,Imperial Brands plc,62,2021-09,2026-10,IMB.L,GBp,1.0,62,62,the ISIN's listing,IMB.L in GBp: 62/62
+GB0007099541,GBp,Prudential PLC,11,2022-02,2025-11,PRU.L,GBp,1.0,11,11,the ISIN's listing,PRU.L in GBp: 11/11
+GB0007188757,GBp,Rio Tinto PLC,20,2022-10,2026-10,RIO.L,GBp,1.0,20,20,the ISIN's listing,RIO.L in GBp: 20/20
+GB0030927254,GBp,ASOS plc,4,2021-09,2021-12,ASC.L,GBp,1.0,4,4,the ISIN's listing,ASC.L in GBp: 4/4
+GB0031215220,GBP,Carnival Corporation & plc,1,2020-07,2020-07,,,,,,no listing matches his prices,CCL in GBP: 0/1; CCLD in GBP: 0/1; CCL-B.TO in GBP: 0/1; 0EV1.L in GBP: 0/1; 1417.TW in GBP: 0/1; CCL in GBp: 0/1; CCLD in GBp: 0/1; CCL-B.TO in GBp: 0/1; 0EV1.L in GBp: 0/1; 1417.TW in GBp: 0/1; CCL in USD: 0/1; CCLD in USD: 0/1; CCL-B.TO in CAD: 0/1; 0EV1.L in USD: 0/1; 1417.TW in TWD: 0/1
+GB00B0YG1K06,GBP,Restaurant Group plc,1,2020-08,2020-08,,,,,,no listing matches his prices,RTNPOWER.NS in GBP: 0/1; RTNINDIA.NS in GBP: 0/1; RTNTF in GBP: 0/1; RTNPOWER.BO in GBP: 0/1; DRI in GBP: 0/1; QSR in GBP: 0/1; RTNPOWER.NS in GBp: 0/1; RTNINDIA.NS in GBp: 0/1; RTNTF in GBp: 0/1; RTNPOWER.BO in GBp: 0/1; DRI in GBp: 0/1; QSR in GBp: 0/1; RTNPOWER.NS in INR: 0/1; RTNINDIA.NS in INR: 0/1; RTNTF in USD: 0/1; RTNPOWER.BO in INR: 0/1; DRI in USD: 0/1; QSR in USD: 0/1
+GB00B10RZP78,EUR,Unilever PLC,12,2021-02,2022-01,UL,EUR,1.0,12,12,found by name (unilever),UNA.AS in EUR: 0/12; UNV0.F in EUR: 0/12; UNV0.SG in EUR: 0/12; ULVR.L in EUR: 0/12; UL in EUR: 12/12; UNVR.JK in EUR: 0/12
+GB00B15FWH70,GBP,Cineworld Group PLC,1,2020-07,2020-07,,,,,,no listing matches his prices,CNK in GBP: 0/1; CNVS in GBP: 0/1; CGX.TO in GBP: 0/1; NCMI in GBP: 0/1; CNK in GBp: 0/1; CNVS in GBp: 0/1; CGX.TO in GBp: 0/1; NCMI in GBp: 0/1; CNK in USD: 0/1; CNVS in USD: 0/1; CGX.TO in CAD: 0/1; NCMI in USD: 0/1
+GB00B15KXQ89,USD,Wisdom Tree Copper ETF,1,2020-07,2020-07,COPA.L,USD,1.0,1,1,the ISIN's listing,COPA.L in USD: 1/1
+GB00B3MBS747,GBp,Ocado Group PLC,1,2024-05,2024-05,OCDO.L,GBp,1.0,1,1,the ISIN's listing,OCDO.L in GBp: 1/1
+GB00B7KR2P84,GBp,easyJet PLC,2,2021-08,2021-09,EZJ.L,GBp,1.0,2,2,the ISIN's listing,EZJ.L in GBp: 2/2
+GB00BMHVL512,USD,Klarna Group PLC,3,2025-12,2026-02,KLAR,USD,1.0,3,3,the ISIN's listing,KLAR in USD: 3/3
+GB00BMT7GT62,USD,Marex Group PLC,5,2026-06,2026-10,MRX,USD,1.0,5,5,the ISIN's listing,MRX in USD: 5/5
+GB00BN7SWP63,GBp,GSK plc,10,2022-08,2024-06,GSK.L,GBp,1.0,10,10,the ISIN's listing,GSK.L in GBp: 10/10
+GG00BPFJTF46,USD,Pershing Square Holdings Ltd.,14,2023-06,2024-07,PSH.L,USD,1.0,14,14,the ISIN's listing,PSH.L in USD: 14/14
+HK0941009539,USD,China Mobile Ltd. (ADR),2,2020-07,2020-08,0941.HK,USD,4.966813,2,2,"market prices x 4.967 (one fixed ratio in every month: ADR, unit or adjusted history)",0941.HK in USD: 0/2; CHLL.L in USD: 0/2; 0941.HK in HKD: 0/2; CHLL.L in GBp: 0/2
+IE000S9YS762,USD,Linde PLC,7,2026-04,2026-10,LIN,USD,1.0,7,7,the ISIN's listing,LIN in USD: 7/7
+IE00B1FZSF77,USD,iShares US Property Yield ETF,8,2020-09,2021-04,IUSP.AS,USD,1.0,8,8,the ISIN's listing,IUSP.AS in USD: 8/8
+IE00B3F81R35,EUR,iShares Core € Corp Bond UCITS ETF,47,2022-12,2026-10,IEAC.L,EUR,1.0,47,47,the ISIN's listing,IEAC.L in EUR: 47/47
+IE00B3F81R35,USD,Cashsubstitut 17-Week US T-Bill,4,2023-07,2023-10,,,,,,no listing matches his prices,IEAC.L in USD: 0/4; IEAC.L in EUR: 0/4
+IE00B40B8R38,EUR,iShares S&P 500 Consumer Staples Sector UCITS ETF,20,2023-08,2025-03,2B7D.DE,EUR,1.0,20,20,the ISIN's listing,2B7D.DE in EUR: 20/20
+IE00B4KBBD01,EUR,iShares S&P 500 Utilities Sector UCITS ETF,17,2023-08,2024-12,2B7A.DE,EUR,1.0,17,17,the ISIN's listing,2B7A.DE in EUR: 17/17
+IE00B4PY7Y77,EUR,iShares USD High Yield Corp Bond UCITS ETF,20,2025-03,2026-10,IS0R.DE,EUR,1.0,20,20,the ISIN's listing,IS0R.DE in EUR: 20/20
+IE00B4WXJJ64,EUR,iShares Core € Govt Bond UCITS ETF,1,2020-07,2020-07,SEGA.L,EUR,1.0,1,1,the ISIN's listing,SEGA.L in EUR: 1/1
+IE00B53SZB19,EUR,iShares NASDAQ 100 ETF USD ACC,6,2023-03,2023-08,CSNDX.SW,EUR,1.0,6,6,the ISIN's listing,CSNDX.SW in EUR: 6/6
+IE00B56GVS15,USD,Alkermes PLC,1,2024-09,2024-09,ALKS,USD,1.0,1,1,the ISIN's listing,ALKS in USD: 1/1
+IE00B5L8K969,EUR,iShares MSCI EM Asia UCITS ETF,17,2023-03,2024-07,CSEMAS.SW,EUR,1.0,17,17,the ISIN's listing,CSEMAS.SW in EUR: 17/17
+IE00B6R52036,EUR,iShares Gold Producers ETF,26,2020-07,2022-08,IAUP.L,EUR,1.0,25,26,the ISIN's listing,IAUP.L in EUR: 25/26
+IE00BD845X29,USD,Adient PLC,1,2024-10,2024-10,ADNT,USD,1.0,1,1,the ISIN's listing,ADNT in USD: 1/1
+IE00BJ38QD84,EUR,SPDR Russell 2000 US Small Cap UCITS ETF,27,2023-04,2026-10,R2US.L,EUR,1.0,27,27,the ISIN's listing,R2US.L in EUR: 27/27
+IE00BJ38QD84,GBP,SPDR Russell 2000 US S/C,27,2020-07,2022-11,R2US.L,GBP,1.0,25,27,the ISIN's listing,R2US.L in GBP: 25/27
+IE00BJ38QD84,GBp,SPDR Russell 2000 U.S. Small Cap,1,2021-12,2021-12,R2US.L,GBP,1.0,1,1,"the table says GBp, its prices are in GBP",R2US.L in GBp: 0/1; ONEV in GBp: 0/1; ONEY in GBp: 0/1; ZPRR.DE in GBp: 0/1; R2US.L in GBP: 1/1
+IE00BJMZDW83,GBP,Dalata Hotel Group PLC,1,2020-07,2020-07,,,,,,no listing matches his prices,DAL in GBP: 0/1; DALBHARAT.NS in GBP: 0/1; 4004.SR in GBP: 0/1; DAL in GBp: 0/1; DALBHARAT.NS in GBp: 0/1; 4004.SR in GBp: 0/1; DAL in USD: 0/1; DALBHARAT.NS in INR: 0/1; 4004.SR in SAR: 0/1
+IE00BMWXKN31,EUR,HSBC Hang Seng Tech UCITS ETF,18,2021-08,2023-01,HSTE.L,EUR,1.0,16,18,the ISIN's listing,HSTE.L in EUR: 16/18
+IE00BQQP9F84,EUR,Edelmetalle VanEck Gold Miners ETF,5,2023-12,2024-04,GDX.L,EUR,1.0,5,5,the ISIN's listing,GDX.L in EUR: 5/5
+IE00BQQP9G91,EUR,VanEck Junior Gold Miners UCITS,6,2024-09,2025-02,GDXJ.L,EUR,1.0,6,6,the ISIN's listing,GDXJ.L in EUR: 6/6
+IE00BSKRJZ44,EUR,iShares $ Treasury Bond 20+yr UCITS ETF,29,2023-08,2025-12,IDTL.L,EUR,1.0,29,29,the ISIN's listing,IDTL.L in EUR: 29/29
+IE00BSKRK281,EUR,iShares € Corp Bonds BBB-BB UCITS EFT,1,2020-07,2020-07,IS06.DE,EUR,1.0,1,1,the ISIN's listing,IS06.DE in EUR: 1/1
+IE00BTN1Y115,USD,Medtronic plc,1,2024-11,2024-11,MDT,USD,1.0,1,1,the ISIN's listing,MDT in USD: 1/1
+IE00BYTBXV33,EUR,Ryanair Holdings PLC,3,2026-05,2026-07,RYA.IR,EUR,1.0,3,3,the ISIN's listing,RYA.IR in EUR: 3/3
+IL0010824113,USD,Check Point Software Technologies Ltd.,2,2020-07,2020-08,CHKP,USD,1.0,2,2,the ISIN's listing,CHKP in USD: 2/2
+IL0011407140,USD,UroGen Pharma Ltd,4,2026-07,2026-10,URGN,USD,1.0,4,4,the ISIN's listing,URGN in USD: 4/4
+IT0001078911,EUR,Interpump Group SpA,2,2026-01,2026-02,IP.MI,EUR,1.0,2,2,the ISIN's listing,IP.MI in EUR: 2/2
+JE00B1VS2W53,USD,WisdomTree Physical Platinum,1,2020-07,2020-07,PHPT.MI,USD,1.0,1,1,found by name (WisdomTree Physical Platinum),1674.T in USD: 0/1; PHPT.MI in USD: 1/1; PHPT.AS in USD: 1/1
+JE00B1VS3333,USD,WisdomTree Physical Silver ETC,76,2020-07,2026-10,PHAG.L,USD,1.0,75,76,the ISIN's listing,PHAG.L in USD: 75/76
+JE00B3DCF752,EUR,Atrium European Real Estate,1,2020-11,2020-11,,,,,,no market data,
+JE00B588CD74,EUR,WisdomTree Physical Swiss Gold,1,2020-10,2020-10,,,,,,no listing matches his prices,SGBX.L in EUR: 0/1; SGBS.MI in EUR: 0/1; PHAG.MI in EUR: 0/1; PHAG.AS in EUR: 0/1; PHAG.L in EUR: 0/1; PHAU.L in EUR: 0/1; SGBX.L in GBp: 0/1; PHAG.L in USD: 0/1; PHAU.L in USD: 1/1
+JE00B588CD74,USD,WisdomTree Physical Swiss Gold ETC,75,2020-07,2026-10,SGBX.L,USD,1.0,68,75,the ISIN's listing,SGBX.L in USD: 68/75
+JP3304200003,JPY,Komatsu Ltd,2,2026-01,2026-02,6301.T,JPY,1.0,2,2,the ISIN's listing,6301.T in JPY: 2/2
+JP3306030002,JPY,Contec Co Ltd.,2,2021-12,2022-01,,,,,,no listing matches his prices,187270.KQ in JPY: 0/2; 300869.SZ in JPY: 0/2; 187270.KQ in KRW: 0/2; 300869.SZ in CNY: 0/2
+JP3313000006,JPY,Sakai Trading Co Ltd.,3,2021-11,2022-01,,,,,,no market data,
+JP3354100004,JPY,Shinoken Group,1,2021-11,2021-11,,,,,,no market data,
+JP3463000004,JPY,Takeda Pharmaceutical Company Limited,11,2023-10,2024-08,4502.T,JPY,1.0,11,11,the ISIN's listing,4502.T in JPY: 11/11
+JP3633400001,JPY,Toyota Motor Corp,1,2025-07,2025-07,7203.T,JPY,1.0,1,1,the ISIN's listing,7203.T in JPY: 1/1
+JP3672400003,JPY,"Nissan Motor Co., Ltd",6,2025-07,2025-12,7201.T,JPY,1.0,6,6,the ISIN's listing,7201.T in JPY: 6/6
+JP3756600007,JPY,Nintendo Co.,7,2024-02,2026-02,7974.T,JPY,1.0,7,7,the ISIN's listing,7974.T in JPY: 7/7
+JP3814800003,JPY,Subaru Corp,2,2026-01,2026-02,7270.T,JPY,1.0,2,2,the ISIN's listing,7270.T in JPY: 2/2
+JP3830800003,JPY,Bridgestone Corp,2,2026-01,2026-02,5108.T,JPY,1.0,2,2,the ISIN's listing,5108.T in JPY: 2/2
+JP3836750004,JPY,PeptiDream Inc.,1,2020-07,2020-07,4587.T,JPY,1.0,1,1,the ISIN's listing,4587.T in JPY: 1/1
+KR7005930003,KRW,Samsung Electronics Co,6,2025-06,2025-11,005930.KS,KRW,1.0,6,6,the ISIN's listing,005930.KS in KRW: 6/6
+KYG017191142,HKD,Alibaba Group Holding Ltd.,4,2025-07,2025-10,9988.HK,HKD,1.0,4,4,the ISIN's listing,9988.HK in HKD: 4/4
+KYG070341048,HKD,Baidu Inc.,5,2025-02,2025-09,9888.HK,HKD,1.0,5,5,the ISIN's listing,9888.HK in HKD: 5/5
+KYG070341048,USD,Baidu Inc.,6,2020-07,2024-06,BIDU,USD,1.0,6,6,found by name (Baidu Inc.),9888.HK in USD: 0/5; BIDU in USD: 6/6
+KYG2119W1069,HKD,China Evergrande Group,11,2020-11,2021-09,,,,,,no listing matches his prices,EGRNF in HKD: 5/11; EVGRF in HKD: 0/8; EGRNF in USD: 0/11; EVGRF in USD: 0/8
+KYG371091086,HKD,Fu Shou Yuan International Group Ltd,9,2021-12,2022-08,,,,,,no listing matches his prices,FSHUF in HKD: 0/9; FSHUF in USD: 0/9
+KYG393871085,USD,GlobalFoundries Inc.,3,2025-02,2025-04,GFS,USD,1.0,3,3,the ISIN's listing,GFS in USD: 3/3
+KYG4412G1010,USD,Herbalife Nutrition Ltd.,1,2020-07,2020-07,HLF,USD,1.0,1,1,the ISIN's listing,HLF in USD: 1/1
+KYG8208B1014,HKD,JD.com Inc,1,2025-03,2025-03,9618.HK,HKD,1.0,1,1,the ISIN's listing,9618.HK in HKD: 1/1
+KYG875721634,EUR,Tencent Holdings Ltd.,24,2020-12,2023-04,NNN1.MU,EUR,1.0,23,24,found by name (Tencent Holdings Ltd.),0700.HK in EUR: 5/24; NNND.SG in EUR: 5/24; NNND.VI in EUR: 5/24; NNN1.MU in EUR: 23/24
+KYG875721634,HKD,Tencent Holdings Ltd,9,2025-02,2026-01,0700.HK,HKD,1.0,9,9,the ISIN's listing,0700.HK in HKD: 9/9
+KYG9830T1067,HKD,Xiaomi Corporation,1,2025-07,2025-07,1810.HK,HKD,1.0,1,1,the ISIN's listing,1810.HK in HKD: 1/1
+LR0008862868,USD,Royal Caribbean Cruises Ltd.,9,2023-08,2025-08,RCL,USD,1.0,8,9,the ISIN's listing,RCL in USD: 8/9
+LU0061462528,EUR,RTL Group SA,28,2024-02,2026-10,RRTL.DE,EUR,1.0,27,28,the ISIN's listing,RRTL.DE in EUR: 27/28
+LU0249326488,EUR,Market Access Jim Rogers Intl Commodity ETF,15,2021-04,2022-06,MRIC.SW,EUR,1.0,15,15,the ISIN's listing,MRIC.SW in EUR: 15/15
+LU0322252924,EUR,Xtrackers FTSE Vietnam Swap UCITS ETF,14,2020-08,2023-10,XFVT.L,EUR,1.0,14,14,the ISIN's listing,XFVT.L in EUR: 14/14
+LU0322253906,EUR,Xtrackers MSCI Europe Small Cap,29,2020-07,2022-11,XXSC.DE,EUR,1.0,29,29,the ISIN's listing,XXSC.DE in EUR: 29/29
+LU0779800910,EUR,Xtrackers CSI Swap UCITS ETF,1,2020-07,2020-07,XCHA.L,EUR,1.0,1,1,the ISIN's listing,XCHA.L in EUR: 1/1
+LU1250154413,EUR,Adler Group S.A.,4,2021-11,2022-02,ADJ.DE,EUR,1.0,4,4,the ISIN's listing,ADJ.DE in EUR: 4/4
+LU1598757687,EUR,ArcelorMittal SA,2,2024-12,2025-01,MT.AS,EUR,1.0,2,2,the ISIN's listing,MT.AS in EUR: 2/2
+LU2010095458,EUR,Global Fashion Group SA,7,2021-11,2022-05,GFG.DE,EUR,1.0,7,7,the ISIN's listing,GFG.DE in EUR: 7/7
+MT0000580101,EUR,Media and Games Invest,33,2020-07,2023-03,,,,,,no listing matches his prices,GGME in EUR: 0/33; SMEL.BO in EUR: 0/33; FILME.BO in EUR: 0/33; PNC.NS in EUR: 0/33; GGME in USD: 0/33; SMEL.BO in INR: 0/33; FILME.BO in INR: 0/33; PNC.NS in INR: 0/33
+NL0000235190,EUR,Airbus SE,3,2020-11,2021-01,AIR.PA,EUR,1.0,3,3,the ISIN's listing,AIR.PA in EUR: 3/3
+NL0006294274,EUR,Euronext N.V.,4,2022-02,2022-05,ENX.PA,EUR,1.0,4,4,the ISIN's listing,ENX.PA in EUR: 4/4
+NL0011585146,EUR,Ferrari NV,2,2026-09,2026-10,RACE.MI,EUR,1.0,2,2,the ISIN's listing,RACE.MI in EUR: 2/2
+NL0011585146,USD,Ferrari N.V.,1,2020-07,2020-07,RACE.MI,USD,1.0,1,1,the ISIN's listing,RACE.MI in USD: 1/1
+NL00150001Q9,EUR,Stellantis NV,5,2026-06,2026-10,STLAM.MI,EUR,1.0,5,5,the ISIN's listing,STLAM.MI in EUR: 5/5
+NL0015000IY2,EUR,Universal Music Group NV,9,2022-03,2025-01,UMG.AS,EUR,1.0,9,9,the ISIN's listing,UMG.AS in EUR: 9/9
+NL0015436031,USD,CureVac N.V.,6,2021-10,2022-03,,,,,,no market data,
+NO0012470089,NOK,Tomra Systems ASA,5,2025-11,2026-03,TOM.OL,NOK,1.0,5,5,the ISIN's listing,TOM.OL in NOK: 5/5
+PLOPTTC00011,EUR,CD Projekt S.A.,1,2020-11,2020-11,CDR.WA,EUR,1.0,1,1,the ISIN's listing,CDR.WA in EUR: 1/1
+PLOPTTC00011,PLN,CD Projekt SA,23,2024-06,2026-10,CDR.WA,PLN,1.0,22,23,the ISIN's listing,CDR.WA in PLN: 22/23
+RU0009062285,,Aeroflot PJSC,5,2021-06,2021-10,,,,,,no market data,
+SE0000106270,SEK,Hennes & Mauritz AB,12,2025-11,2026-10,HM-B.ST,SEK,1.0,12,12,the ISIN's listing,HM-B.ST in SEK: 12/12
+SE0000862997,SEK,Billerud AB,2,2026-01,2026-02,BILL.ST,SEK,1.0,2,2,the ISIN's listing,BILL.ST in SEK: 2/2
+SE0011614445,EUR,Gamigo AG,2,2020-07,2020-07,,,,,,no market data,
+SE0012673267,SEK,Evolution AB,3,2026-08,2026-10,EVO.ST,SEK,1.0,3,3,the ISIN's listing,EVO.ST in SEK: 3/3
+SE0015961909,SEK,Hexagon AB,2,2023-08,2023-09,HEXA-B.ST,SEK,1.0,2,2,the ISIN's listing,HEXA-B.ST in SEK: 2/2
+TICKER:912796Z28,USD,Cashsubstitut 52-Week US T-Bill Feb 24,4,2023-04,2023-07,,,,,,no market data,
+TICKER:912797HC4,USD,Anleihen 7 Year US-T Govt. Note,1,2023-08,2023-08,,,,,,no market data,
+TICKER:912797LC9,USD,26 Weeks US-T Bill,4,2024-06,2024-10,,,,,,no market data,
+TICKER:912797NU7,USD,52-Week US T-Bill,10,2025-03,2025-12,,,,,,no listing matches his prices,SHAQUAK.BO in USD: 0/10; SHAQUAK.BO in INR: 0/10
+TICKER:912810TT5,USD,30 Year US-T Govt. Note,23,2023-11,2025-12,,,,,,no market data,
+TICKER:91282CHJ3,USD,Anleihen 7 Year US-T Govt. Note,2,2023-09,2023-10,,,,,,no market data,
+TICKER:DBS:SP,SGD,DBS Group Holdings LTD,1,2020-08,2020-08,D05.SI,SGD,1.0,1,1,found by name (DBS Group Holdings LTD),D05.SI in SGD: 1/1; DBSDY in SGD: 0/1; DBSDF in SGD: 0/1
+TICKER:SNAP,USD,Snap Inc.,1,2020-07,2020-07,SNAP,USD,1.0,1,1,found by name (Snap Inc.),SNAP in USD: 1/1; SNA in USD: 0/1; 1SI.F in USD: 1/1
+TICKER:VXM,,VIX–Mini–Future,1,2022-09,2022-09,,,,,,no listing matches his prices,VXM.TO in ?: 1/1; VXM-B.TO in ?: 0/1; VXM.TO in CAD: 1/1; VXM-B.TO in CAD: 0/1
+TICKER:VXM,USD,VIX Mini Future,15,2020-12,2022-04,,,,,,no listing matches his prices,VXM.TO in USD: 4/15; VXM-B.TO in USD: 2/15; VXM.TO in CAD: 1/15; VXM-B.TO in CAD: 1/15
+TICKER:VXM/G4,USD,"VIX Future mini (long, 14. Feb)",1,2024-01,2024-01,,,,,,no listing matches his prices,UVIX in USD: 0/1; SVIX in USD: 0/1; LVO.MI in USD: 0/1; VOOL.DE in USD: 0/1; LVO.MI in EUR: 0/1; VOOL.DE in EUR: 0/1
+TICKER:bitcoin,USD,Bitcoin,1,2024-09,2024-09,,,,,,no market data,
+TICKER:derivate 17,USD,Derivate 17. Mai VIX Future,2,2023-05,2023-06,,,,,,no market data,
+TICKER:platin physisch,USD,Platin (physisch),19,2021-02,2022-08,,,,,,no market data,
+US0008991046,USD,ADMA Biologics Inc,7,2025-09,2026-03,ADMA,USD,1.0,7,7,the ISIN's listing,ADMA in USD: 7/7
+US0010551028,USD,Aflac Inc,10,2025-09,2026-06,AFL,USD,1.0,10,10,the ISIN's listing,AFL in USD: 10/10
+US00165C1045,USD,AMC Entertainment Holdings,2,2020-12,2021-01,AMC,USD,1.0,2,2,the ISIN's listing,AMC in USD: 2/2
+US00287Y1091,USD,Average Grower AbbVie Inc.,5,2023-12,2024-04,ABBV,USD,1.0,5,5,the ISIN's listing,ABBV in USD: 5/5
+US00724F1012,USD,Adobe Inc.,14,2022-08,2026-01,ADBE,USD,1.0,14,14,the ISIN's listing,ADBE in USD: 14/14
+US0080731088,USD,AeroVironment Inc,2,2022-07,2022-09,AVAV,USD,1.0,1,2,the ISIN's listing,AVAV in USD: 1/2
+US01609W1027,EUR,Alibaba Group,25,2020-12,2023-08,BABA,EUR,1.0,23,25,the ISIN's listing,BABA in EUR: 23/25
+US01609W1027,HKD,Alibaba Group Holding Ltd,2,2020-07,2020-08,9988.HK,HKD,1.0,2,2,found by name (Alibaba Group Holding Ltd),BABA in HKD: 0/2; 9988.HK in HKD: 2/2; AHLA.DE in HKD: 0/2; BABAN.MX in HKD: 0/2
+US01609W1027,USD,Alibaba Group Holding Ltd.,9,2024-02,2024-10,BABA,USD,1.0,8,9,the ISIN's listing,BABA in USD: 8/9
+US02079K3059,,Alphabet Inc.,1,2023-02,2023-02,GOOGL,,1.0,1,1,the ISIN's listing,GOOGL in ?: 1/1
+US02079K3059,USD,Alphabet Inc.,4,2023-03,2023-06,GOOGL,USD,1.0,4,4,the ISIN's listing,GOOGL in USD: 4/4
+US02081G2012,USD,Alphatec Holdings Inc,10,2021-11,2022-09,ATEC,USD,1.0,10,10,the ISIN's listing,ATEC in USD: 10/10
+US02209S1033,USD,Altria Group Inc,76,2020-07,2026-10,MO,USD,1.0,76,76,the ISIN's listing,MO in USD: 76/76
+US0231351067,,Amazon.com Inc.,1,2023-02,2023-02,AMZN,,1.0,1,1,the ISIN's listing,AMZN in ?: 1/1
+US0231351067,USD,Amazon.com Inc.,1,2023-03,2023-03,AMZN,USD,1.0,1,1,the ISIN's listing,AMZN in USD: 1/1
+US02376R1023,USD,American Airlines Group Inc.,2,2021-12,2022-01,AAL,USD,1.0,2,2,the ISIN's listing,AAL in USD: 2/2
+US03073E1055,USD,AmerisourceBergen Corp.,5,2020-07,2020-11,COR,USD,1.0,5,5,the ISIN's listing,COR in USD: 5/5
+US03782L1017,USD,Appian Corp.,2,2021-04,2021-05,APPN,USD,1.0,2,2,the ISIN's listing,APPN in USD: 2/2
+US0378331005,,Apple Inc.,1,2023-02,2023-02,AAPL,,1.0,1,1,the ISIN's listing,AAPL in ?: 1/1
+US0378331005,USD,Apple Inc.,5,2023-03,2023-07,AAPL,USD,1.0,5,5,the ISIN's listing,AAPL in USD: 5/5
+US0382221051,USD,Applied Materials Inc,1,2025-02,2025-02,AMAT,USD,1.0,1,1,the ISIN's listing,AMAT in USD: 1/1
+US03969K1088,USD,Arcutis Biotherapeutics Inc,14,2025-09,2026-10,ARQT,USD,1.0,13,14,the ISIN's listing,ARQT in USD: 13/14
+US03990B1017,USD,Ares Management Corp,3,2026-08,2026-10,ARES,USD,1.0,3,3,the ISIN's listing,ARES in USD: 3/3
+US0537741052,USD,Avis Budget Group Inc,7,2020-12,2022-07,CAR,USD,1.0,6,7,the ISIN's listing,CAR in USD: 6/7
+US05464T1043,USD,Axsome Therapeutics Inc,14,2025-09,2026-10,AXSM,USD,1.0,14,14,the ISIN's listing,AXSM in USD: 14/14
+US0605051046,USD,Bank of America Corp.,11,2024-02,2025-05,BAC,USD,1.0,11,11,the ISIN's listing,BAC in USD: 11/11
+US06417N1037,USD,Bank OZK,12,2024-05,2026-10,OZK,USD,1.0,12,12,the ISIN's listing,OZK in USD: 12/12
+US06746P6218,USD,iPath Series B S&P 500 VIX,5,2020-07,2020-11,VXX,USD,1.0,4,5,the ISIN's listing,VXX in USD: 4/5
+US07160F1075,USD,Baudax Bio Inc.,1,2020-07,2020-07,BXRXQ,USD,1.0,1,1,found by name (Baudax Bio Inc.),BXRXQ in USD: 1/1
+US07373V1052,USD,Beam Therapeutics Inc,4,2026-07,2026-10,BEAM,USD,1.0,4,4,the ISIN's listing,BEAM in USD: 4/4
+US09058V1035,USD,BioCryst Pharmaceuticals Inc,2,2025-09,2025-10,BCRX,USD,1.0,2,2,the ISIN's listing,BCRX in USD: 2/2
+US09061G1013,USD,Biomarin Pharmaceutical Inc,24,2024-10,2026-10,BMRN,USD,1.0,24,24,the ISIN's listing,BMRN in USD: 24/24
+US09075V1026,USD,BioNTech SE,1,2021-11,2021-11,22UA.DE,USD,1.0,1,1,the ISIN's listing,22UA.DE in USD: 1/1
+US09255R2022,USD,Blackrock Debt Strategies FD,13,2020-11,2021-11,DSU,USD,1.0,13,13,the ISIN's listing,DSU in USD: 13/13
+US09857L1089,USD,Booking Holdings Inc,8,2020-07,2026-06,BKNG,USD,1.0,8,8,the ISIN's listing,BKNG in USD: 8/8
+US1011211018,USD,BXP Inc,3,2026-02,2026-04,BXP,USD,1.0,3,3,the ISIN's listing,BXP in USD: 3/3
+US1101221083,USD,Average Grower Bristol-Myers Squibb Co.,6,2023-05,2023-10,BMY,USD,1.0,6,6,the ISIN's listing,BMY in USD: 6/6
+US11135F1012,USD,Broadcom Inc,5,2025-04,2025-08,AVGO,USD,1.0,5,5,the ISIN's listing,AVGO in USD: 5/5
+US12008R1077,USD,Builders FirstSource Inc,3,2025-07,2026-10,BLDR,USD,1.0,3,3,the ISIN's listing,BLDR in USD: 3/3
+US12468P1049,USD,C3.AI Inc.,4,2021-05,2021-08,AI,USD,1.0,3,4,the ISIN's listing,AI in USD: 3/4
+US1252691001,USD,CF Industries Holdings Inc,4,2026-07,2026-10,CF,USD,1.0,4,4,the ISIN's listing,CF in USD: 4/4
+US12769G1004,USD,Caesars Entertainment Inc,8,2025-05,2026-02,CZR,USD,1.0,8,8,the ISIN's listing,CZR in USD: 8/8
+US13462K1097,USD,Camping World Holdings Inc.,1,2020-07,2020-07,CWH,USD,1.0,1,1,the ISIN's listing,CWH in USD: 1/1
+US1431301027,USD,CarMax Inc.,8,2020-07,2026-10,KMX,USD,1.0,8,8,the ISIN's listing,KMX in USD: 8/8
+US14875P2065,USD,Catabasis Pharmaceuticals,4,2020-07,2020-10,,,,,,no market data,
+US1501851067,USD,Six Flags Entertainment Corp,4,2025-05,2025-08,FUN,USD,1.0,4,4,the ISIN's listing,FUN in USD: 4/4
+US15677J1088,USD,Ceridian HCM Holding Inc.,1,2023-07,2023-07,,,,,,no market data,
+US161175BS22,USD,Charter Communications Inc.,2,2024-08,2024-09,CHTR,USD,1.0,2,2,found by name (Charter Communications Inc.),CHTR in USD: 2/2; CHTRP in USD: 0/2; CQD.DU in USD: 2/2; CHTR.VI in USD: 2/2
+US16119P1084,USD,Charter Communications Inc,7,2024-01,2026-10,CHTR,USD,1.0,7,7,the ISIN's listing,CHTR in USD: 7/7
+US1630721017,USD,Cheesecake Factory Inc.,1,2020-07,2020-07,CAKE,USD,1.0,1,1,the ISIN's listing,CAKE in USD: 1/1
+US1638511089,USD,The Chemours Co,4,2026-07,2026-10,CC,USD,1.0,4,4,the ISIN's listing,CC in USD: 4/4
+US1746101054,USD,Citizen Financial Group,11,2024-05,2026-01,CFG,USD,1.0,11,11,the ISIN's listing,CFG in USD: 11/11
+US1890541097,USD,Clorox Co,12,2024-03,2025-08,CLX,USD,1.0,12,12,the ISIN's listing,CLX in USD: 12/12
+US1912161007,USD,Coca-Cola Co.,10,2024-01,2024-12,KO,USD,1.0,10,10,the ISIN's listing,KO in USD: 10/10
+US19260Q1076,USD,Coinbase Global Inc.,1,2022-02,2022-02,COIN,USD,1.0,1,1,the ISIN's listing,COIN in USD: 1/1
+US2105021008,USD,"Consumer Portfolio Services, Inc.",1,2023-08,2023-08,CPSS,USD,1.0,1,1,the ISIN's listing,CPSS in USD: 1/1
+US2298991090,USD,Cullen/Frost Bankers Inc,12,2024-05,2026-10,CFR,USD,1.0,12,12,the ISIN's listing,CFR in USD: 12/12
+US2435371073,USD,Deckers Outdoor Corp,5,2026-06,2026-10,DECK,USD,1.0,5,5,the ISIN's listing,DECK in USD: 5/5
+US2441991054,USD,Deere & Co,5,2020-07,2026-01,DE,USD,1.0,5,5,the ISIN's listing,DE in USD: 5/5
+US2546871060,USD,The Walt Disney Co,25,2022-06,2026-10,DIS,USD,1.0,24,25,the ISIN's listing,DIS in USD: 24/25
+US2561631068,USD,DocuSign Inc.,10,2021-03,2025-04,DOCU,USD,1.0,10,10,the ISIN's listing,DOCU in USD: 10/10
+US2567461080,USD,Dollar Tree Inc.,6,2021-06,2021-11,DLTR,USD,1.0,6,6,the ISIN's listing,DLTR in USD: 6/6
+US25809K1051,USD,DoorDash Inc,2,2026-09,2026-10,DASH,USD,1.0,2,2,the ISIN's listing,DASH in USD: 2/2
+US25960P1093,USD,Douglas Emmett,19,2025-04,2026-10,DEI,USD,1.0,19,19,the ISIN's listing,DEI in USD: 19/19
+US26210C1045,USD,Dropbox Inc,19,2025-01,2026-07,DBX,USD,1.0,19,19,the ISIN's listing,DBX in USD: 19/19
+US26603R1068,USD,Duolingo Inc,1,2022-06,2022-06,DUOL,USD,1.0,1,1,the ISIN's listing,DUOL in USD: 1/1
+US26701L1008,USD,Dutch Bros Inc.,5,2025-03,2026-06,BROS,USD,1.0,5,5,the ISIN's listing,BROS in USD: 5/5
+US2674751019,USD,Dycom Industries Inc,1,2022-07,2022-07,DY,USD,1.0,1,1,the ISIN's listing,DY in USD: 1/1
+US26856L1035,USD,e.l.f. Beauty Inc,2,2026-05,2026-06,ELF,USD,1.0,1,2,the ISIN's listing,ELF in USD: 1/2
+US28176E1082,USD,Edwards Lifesciences Corp,5,2024-11,2025-03,EW,USD,1.0,5,5,the ISIN's listing,EW in USD: 5/5
+US2855121099,EUR,Electronic Arts,16,2020-10,2022-01,,,,,,no market data,
+US29786A1060,USD,Etsy Inc,12,2023-02,2026-10,ETSY,USD,1.0,12,12,the ISIN's listing,ETSY in USD: 12/12
+US29975E1091,USD,Eventbrite Inc.,1,2022-01,2022-01,,,,,,no market data,
+US30063P1057,USD,Exact Sciences Corp.,1,2020-07,2020-07,,,,,,no listing matches his prices,EXL.DE in USD: 0/1; EXL.DE in EUR: 0/1
+US30303M1027,,Meta Platforms Inc.,1,2023-02,2023-02,META,,1.0,1,1,the ISIN's listing,META in ?: 1/1
+US30303M1027,USD,Facebook Inc.,16,2021-05,2023-07,META,USD,1.0,16,16,the ISIN's listing,META in USD: 16/16
+US3134003017,USD,Federal Home Loan Mortgage Corporation,4,2026-07,2026-10,FMCC,USD,1.0,4,4,the ISIN's listing,FMCC in USD: 4/4
+US3135861090,USD,Federal National Mortgage Association,4,2026-07,2026-10,FNMA,USD,1.0,4,4,the ISIN's listing,FNMA in USD: 4/4
+US3167731005,USD,Fifth Third Bancorp,4,2025-10,2026-01,FITB,USD,1.0,4,4,the ISIN's listing,FITB in USD: 4/4
+US3453708600,USD,Ford Motor Co,10,2020-09,2026-10,F,USD,1.0,9,10,the ISIN's listing,F in USD: 9/10
+US36162J1060,USD,Geo Group Inc.,9,2020-11,2024-12,GEO,USD,1.0,8,9,the ISIN's listing,GEO in USD: 8/9
+US36257Y1091,USD,Gaotu Techedu Inc.,1,2021-07,2021-07,18WA.DU,USD,1.0,1,1,found by name (Gaotu Techedu Inc.),GOTU in USD: 1/1; 18WA.F in USD: 0/1; 18WA.DU in USD: 1/1; 0A7G.L in USD: 1/1
+US36467W1099,USD,GameStop Corp,4,2022-04,2022-09,GME,USD,1.0,3,4,the ISIN's listing,GME in USD: 3/4
+US3737371050,USD,Gerdau SA,2,2024-06,2024-07,GGB,USD,1.0,2,2,the ISIN's listing,GGB in USD: 2/2
+US37954A2042,USD,Global Medical REIT Inc.,1,2023-03,2023-03,3UN0.SG,USD,1.0,1,1,found by name (Global Medical REIT Inc.),3UN0.SG in USD: 1/1; 3UN0.MU in USD: 1/1
+US38141G1040,USD,The Goldman Sachs Group Inc.,6,2024-02,2024-07,GS,USD,1.0,6,6,the ISIN's listing,GS in USD: 6/6
+US3825501014,USD,Goodyear Tire & Rubber Co,2,2026-02,2026-03,GT,USD,1.0,2,2,the ISIN's listing,GT in USD: 2/2
+US4180561072,USD,Hasbro Inc.,1,2024-07,2024-07,HAS,USD,1.0,1,1,the ISIN's listing,HAS in USD: 1/1
+US42250P1030,USD,Healthpeak Properties Inc,4,2022-05,2022-08,DOC,USD,1.0,4,4,the ISIN's listing,DOC in USD: 4/4
+US42809H1077,USD,Hess Corp.,2,2020-07,2020-08,,,,,,no listing matches his prices,HESM in USD: 0/2; HESAY in USD: 0/2; HESAF in USD: 0/2
+US43283X1054,USD,Hilton Grand Vacations Inc,3,2026-02,2026-04,HGV,USD,1.0,3,3,the ISIN's listing,HGV in USD: 3/3
+US4370761029,USD,The Home Depot Inc.,1,2023-11,2023-11,HD,USD,1.0,1,1,the ISIN's listing,HD in USD: 1/1
+US4485791028,USD,Hyatt Hotels Corp,1,2026-04,2026-04,H,USD,1.0,1,1,the ISIN's listing,H in USD: 1/1
+US4581401001,USD,Intel Corp.,7,2020-09,2024-07,INTC,USD,1.0,7,7,the ISIN's listing,INTC in USD: 7/7
+US4595061015,USD,International Flavors & Fragrances Inc,5,2026-02,2026-06,IFF,USD,1.0,5,5,the ISIN's listing,IFF in USD: 5/5
+US4601461035,USD,International Paper Co,4,2020-07,2026-10,IP,USD,1.0,4,4,the ISIN's listing,IP in USD: 4/4
+US46284V1017,USD,Iron Mountain Inc,1,2022-09,2022-09,IRM,USD,1.0,1,1,the ISIN's listing,IRM in USD: 1/1
+US4642875235,USD,iShares PHLX Semiconductor ETF,5,2020-07,2020-11,SOXX,USD,1.0,5,5,the ISIN's listing,SOXX in USD: 5/5
+US4642887784,USD,ISHARES US REGIONAL BANKS ET,2,2020-11,2020-12,IAT,USD,1.0,2,2,the ISIN's listing,IAT in USD: 2/2
+US46625H1005,USD,JPMorgan Chase & Co.,6,2024-02,2024-07,JPM,USD,1.0,6,6,the ISIN's listing,JPM in USD: 6/6
+US47233W1099,USD,Jefferies Financial Group Inc,2,2025-07,2025-08,JEF,USD,1.0,2,2,the ISIN's listing,JEF in USD: 2/2
+US4771431016,USD,JetBlue Airways Corp,3,2025-01,2025-03,JBLU,USD,1.0,3,3,the ISIN's listing,JBLU in USD: 3/3
+US4781601046,USD,Johnson & Johnson,21,2024-07,2026-10,JNJ,USD,1.0,21,21,the ISIN's listing,JNJ in USD: 21/21
+US48581R2058,USD,Joint Stock Company Kaspi.kz,2,2026-09,2026-10,KSPI,USD,1.0,2,2,the ISIN's listing,KSPI in USD: 2/2
+US49427F1084,USD,Kilroy Realty Corp,3,2026-02,2026-04,KRC,USD,1.0,3,3,the ISIN's listing,KRC in USD: 3/3
+US5007541064,USD,The Kraft Heinz Company,12,2023-12,2024-11,KHC,USD,1.0,12,12,the ISIN's listing,KHC in USD: 12/12
+US50077B2079,USD,Kratos Defense & Security Solutions Inc,4,2022-04,2022-07,KTOS,USD,1.0,4,4,the ISIN's listing,KTOS in USD: 4/4
+US50101L1061,USD,Krispy Kreme Inc,9,2021-09,2025-02,DNUT,USD,1.0,9,9,the ISIN's listing,DNUT in USD: 9/9
+US50127T1097,USD,Kura Oncology Inc,4,2026-07,2026-10,KURA,USD,1.0,4,4,the ISIN's listing,KURA in USD: 4/4
+US5178341070,USD,Las Vegas Sands Corp,3,2025-05,2025-07,LVS,USD,1.0,3,3,the ISIN's listing,LVS in USD: 3/3
+US5184391044,USD,The Estee Lauder Companies,1,2025-03,2025-03,EL,USD,1.0,1,1,the ISIN's listing,EL in USD: 1/1
+US5398301094,USD,Lockheed Martin Corp.,16,2021-03,2022-06,LMT,USD,1.0,16,16,the ISIN's listing,LMT in USD: 16/16
+US5529531015,USD,MGM Resorts International,5,2026-02,2026-06,MGM,USD,1.0,5,5,the ISIN's listing,MGM in USD: 5/5
+US5543821012,USD,Macerich Co,9,2020-07,2026-01,MAC,USD,1.0,9,9,the ISIN's listing,MAC in USD: 9/9
+US5590801065,USD,Magellan Midstream Partners,9,2020-11,2021-07,,,,,,no market data,
+US57636Q1040,USD,Mastercard Inc,6,2025-12,2026-05,MA,USD,1.0,6,6,the ISIN's listing,MA in USD: 6/6
+US5770811025,USD,Mattel Inc.,3,2020-08,2020-10,MAT,USD,1.0,3,3,the ISIN's listing,MAT in USD: 3/3
+US5770961002,USD,Matterport Inc.,1,2022-03,2022-03,,,,,,no market data,
+US5801351017,USD,McDonald's Corp,2,2026-05,2026-06,MCD,USD,1.0,2,2,the ISIN's listing,MCD in USD: 2/2
+US58463J3041,USD,Medical Properties Trust Inc.,1,2023-02,2023-02,MPT,USD,1.0,1,1,the ISIN's listing,MPT in USD: 1/1
+US58733R1023,USD,MercadoLibre Inc,1,2025-10,2025-10,MELI,USD,1.0,1,1,the ISIN's listing,MELI in USD: 1/1
+US58933Y1055,USD,Merck & Co Inc,20,2024-12,2026-10,MRK,USD,1.0,20,20,the ISIN's listing,MRK in USD: 20/20
+US5949181045,,Microsoft Corp.,1,2023-02,2023-02,MSFT,,1.0,1,1,the ISIN's listing,MSFT in ?: 1/1
+US5949181045,USD,Microsoft Corp.,26,2022-01,2026-03,MSFT,USD,1.0,26,26,the ISIN's listing,MSFT in USD: 26/26
+US5950171042,USD,Microchip Technology Inc,1,2026-03,2026-03,MCHP,USD,1.0,1,1,the ISIN's listing,MCHP in USD: 1/1
+US60770K1079,USD,Moderna Inc,2,2024-12,2026-05,MRNA,USD,1.0,2,2,the ISIN's listing,MRNA in USD: 2/2
+US60786M1053,USD,Moelis & Co,1,2025-07,2025-07,MC,USD,1.0,1,1,the ISIN's listing,MC in USD: 1/1
+US6311031081,USD,Nasdaq Inc,3,2022-09,2022-11,NDAQ,USD,1.0,2,3,the ISIN's listing,NDAQ in USD: 2/3
+US63253R2013,USD,National Kazatomprom JSC,18,2020-07,2021-12,KAP.IL,USD,1.0,18,18,the ISIN's listing,KAP.IL in USD: 18/18
+US6516391066,USD,Newmont Mining Corp.,17,2021-02,2022-06,NEM,USD,1.0,17,17,the ISIN's listing,NEM in USD: 17/17
+US6541061031,USD,Nike Inc,7,2024-08,2026-09,NKE,USD,1.0,7,7,the ISIN's listing,NKE in USD: 7/7
+US67066G1040,USD,NVIDIA Corp,3,2025-04,2025-07,NVDA,USD,1.0,3,3,the ISIN's listing,NVDA in USD: 3/3
+US67073B1061,USD,Nuveen Preferred and Income Term Fund,1,2025-11,2025-11,JPC,USD,1.0,1,1,the ISIN's listing,JPC in USD: 1/1
+US67075A1060,USD,Nuveen Preferred and Income Term Fund,49,2022-09,2026-10,,,,,,no listing matches his prices,JPC in USD: 11/49; NPFI in USD: 0/31
+US67421J1088,USD,Oatly Group AB,10,2021-09,2022-06,OTLY,USD,1.0,9,10,the ISIN's listing,OTLY in USD: 9/10
+US6819361006,USD,Omega Healthcare Investors,26,2023-03,2026-10,OHI,USD,1.0,26,26,the ISIN's listing,OHI in USD: 26/26
+US68389X1054,USD,Oracle Corp,5,2025-04,2025-08,ORCL,USD,1.0,5,5,the ISIN's listing,ORCL in USD: 5/5
+US70450Y1038,USD,PayPal Holdings Inc,1,2024-03,2024-03,PYPL,USD,1.0,1,1,the ISIN's listing,PYPL in USD: 1/1
+US70614W1009,USD,Peloton Interactive Inc.,1,2020-07,2020-07,PTON,USD,1.0,1,1,the ISIN's listing,PTON in USD: 1/1
+US7075691094,USD,PENN Entertainment Inc,2,2025-05,2025-06,PENN,USD,1.0,2,2,the ISIN's listing,PENN in USD: 2/2
+US70975L1070,USD,PENUMBRA INC,2,2020-12,2021-01,PEN,USD,1.0,1,2,the ISIN's listing,PEN in USD: 1/2
+US71531R1095,USD,Pershing Square Tontine Holding,12,2021-08,2022-07,,,,,,no listing matches his prices,PSHZF in USD: 0/12; PSH.L in USD: 0/12; PSH.L in GBp: 0/12
+US7170811035,USD,Pfizer Inc,12,2020-07,2025-06,PFE,USD,1.0,12,12,the ISIN's listing,PFE in USD: 12/12
+US71943U1043,USD,Physicians Realty Trust,7,2023-03,2023-09,DOC,USD,0.682369,6,7,"market prices x 0.6824 (one fixed ratio in every month: ADR, unit or adjusted history)",DOC in USD: 0/7
+US7223041028,USD,PDD Holdings Inc.,4,2024-03,2024-06,9PDA.SG,USD,1.0,4,4,the ISIN's listing,9PDA.SG in USD: 4/4
+US7427181091,USD,Procter & Gamble Co,5,2026-02,2026-06,PG,USD,1.0,5,5,the ISIN's listing,PG in USD: 5/5
+US7443201022,USD,Prudential Financial Inc,6,2022-11,2023-12,PRU,USD,1.0,6,6,the ISIN's listing,PRU in USD: 6/6
+US74640Y1064,USD,Purple Innovation Inc.,1,2020-11,2020-11,PRPL,USD,1.0,1,1,the ISIN's listing,PRPL in USD: 1/1
+US74934Q1085,USD,RCI HOSPITALITY HOLDINGS INC,2,2020-11,2020-12,RICK,USD,1.0,1,2,the ISIN's listing,RICK in USD: 1/2
+US75513E1010,USD,Raytheon Technologies Corp.,7,2020-07,2021-01,RTX,USD,1.0,7,7,the ISIN's listing,RTX in USD: 7/7
+US7710491033,USD,Roblox Corp.,3,2022-02,2024-04,RBLX,USD,1.0,3,3,the ISIN's listing,RBLX in USD: 3/3
+US77311W1018,USD,Rocket Companies Inc,1,2024-07,2024-07,RKT,USD,1.0,1,1,the ISIN's listing,RKT in USD: 1/1
+US7782961038,USD,Ross Stores Inc.,1,2023-11,2023-11,ROST,USD,1.0,1,1,the ISIN's listing,ROST in USD: 1/1
+US78440X1019,USD,SL Green Realty Corp.,1,2020-07,2020-07,SLG,USD,1.0,1,1,the ISIN's listing,SLG in USD: 1/1
+US78573L1061,USD,Sabra Health Care REIT Inc.,1,2023-03,2023-03,SBRA,USD,1.0,1,1,the ISIN's listing,SBRA in USD: 1/1
+US8036071004,USD,Sarepta Therapeutics Inc.,1,2020-07,2020-07,SRPT,USD,1.0,1,1,the ISIN's listing,SRPT in USD: 1/1
+US81282V1008,USD,SeaWorld Entertainment Inc.,9,2021-06,2025-05,PRKS,USD,1.0,9,9,the ISIN's listing,PRKS in USD: 9/9
+US8288061091,USD,Simon Property Group,17,2020-11,2026-05,SPG,USD,1.0,16,17,the ISIN's listing,SPG in USD: 16/17
+US8447411088,USD,Southwest Airlines Co,3,2026-05,2026-07,LUV,USD,1.0,3,3,the ISIN's listing,LUV in USD: 3/3
+US85208M1027,USD,Sprouts Farmers Market Inc,5,2026-05,2026-09,SFM,USD,1.0,5,5,the ISIN's listing,SFM in USD: 5/5
+US8552441094,USD,Starbucks Corp,17,2025-03,2026-07,SBUX,USD,1.0,17,17,the ISIN's listing,SBUX in USD: 17/17
+US87650L1035,USD,Tarsus Pharmaceuticals Inc,4,2026-07,2026-10,TARS,USD,1.0,4,4,the ISIN's listing,TARS in USD: 4/4
+US88160R1014,USD,Tesla Inc,19,2021-05,2026-04,TSLA,USD,1.0,18,19,the ISIN's listing,TSLA in USD: 18/19
+US8835561023,USD,Thermo Fisher Scientific Inc,10,2025-05,2026-03,TMO,USD,1.0,10,10,the ISIN's listing,TMO in USD: 10/10
+US8894781033,USD,"Toll Brothers, Inc.",5,2023-08,2023-12,TOL,USD,1.0,5,5,the ISIN's listing,TOL in USD: 5/5
+US89055F1030,USD,TopBuild Corp.,5,2023-08,2023-12,,,,,,no market data,
+US89422G1076,USD,Travere Therapeutics Inc,4,2026-07,2026-10,TVTX,USD,1.0,4,4,the ISIN's listing,TVTX in USD: 4/4
+US8982021060,USD,Trupanion Inc.,1,2020-07,2020-07,TRUP,USD,1.0,1,1,the ISIN's listing,TRUP in USD: 1/1
+US90214J1016,USD,2U Inc.,8,2021-04,2021-11,,,,,,no listing matches his prices,2UK.MU in USD: 0/8; 2UK.F in USD: 0/8; 2UK.MU in EUR: 0/8; 2UK.F in EUR: 0/8
+US9024941034,USD,Tyson Foods Inc.,16,2020-07,2021-10,TSN,USD,1.0,16,16,the ISIN's listing,TSN in USD: 16/16
+US90384S3031,USD,Ulta Beauty Inc,2,2026-05,2026-06,ULTA,USD,1.0,2,2,the ISIN's listing,ULTA in USD: 2/2
+US9099071071,USD,United Bankshares Inc,9,2024-05,2025-08,UBSI,USD,1.0,9,9,the ISIN's listing,UBSI in USD: 9/9
+US9100471096,USD,United Airlines Holdings Inc.,4,2021-06,2021-09,UAL,USD,1.0,4,4,the ISIN's listing,UAL in USD: 4/4
+US9197941076,USD,Valley National Bancorp,8,2026-03,2026-10,VLY,USD,1.0,8,8,the ISIN's listing,VLY in USD: 8/8
+US92343V1044,USD,Verizon Communications Inc.,4,2023-04,2023-07,VZ,USD,1.0,4,4,the ISIN's listing,VZ in USD: 4/4
+US92826C8394,USD,Visa Inc.,8,2024-03,2024-09,V,USD,1.0,8,8,the ISIN's listing,V in USD: 8/8
+US92839U2069,USD,Visteon Corp,15,2021-12,2025-04,VC,USD,1.0,15,15,the ISIN's listing,VC in USD: 15/15
+US9286611077,USD,VolitionRX Ltd.,33,2020-07,2023-03,VNRX,USD,1.0,29,33,the ISIN's listing,VNRX in USD: 29/33
+US9290421091,USD,Vornado Realty Trust,3,2026-02,2026-04,VNO,USD,1.0,3,3,the ISIN's listing,VNO in USD: 3/3
+US94106L1098,USD,Waste Management Inc,1,2026-10,2026-10,WM,USD,1.0,1,1,the ISIN's listing,WM in USD: 1/1
+US94419L1017,USD,Wayfair Inc,1,2026-04,2026-04,W,USD,1.0,1,1,the ISIN's listing,W in USD: 1/1
+US9741551033,USD,Wingstop Inc.,2,2023-01,2023-02,WING,USD,1.0,2,2,the ISIN's listing,WING in USD: 2/2
+US98138J2069,USD,Workhorse Group Inc.,1,2020-11,2020-11,WKHS,USD,1.0,1,1,the ISIN's listing,WKHS in USD: 1/1
+US9831341071,USD,Wynn Resorts Ltd,5,2026-02,2026-07,WYNN,USD,1.0,5,5,the ISIN's listing,WYNN in USD: 5/5
+US9897011071,USD,Zions Bancorp NA,3,2024-05,2025-11,ZION,USD,1.0,3,3,the ISIN's listing,ZION in USD: 3/3
+USY384721251,EUR,Hyundai Motor Company,1,2020-08,2020-08,,,,,,no listing matches his prices,005380.KS in EUR: 0/1; 005385.KS in EUR: 0/1; 005387.KS in EUR: 0/1; 005389.KS in EUR: 0/1; 005380.KS in KRW: 0/1; 005385.KS in KRW: 0/1; 005387.KS in KRW: 0/1; 005389.KS in KRW: 0/1
+VGG1890L1076,USD,Capri Holdings Ltd,4,2026-07,2026-10,CPRI,USD,1.0,4,4,the ISIN's listing,CPRI in USD: 4/4
+XC0009653103,USD,Silber (1 Feinunze) physisch,1,2020-07,2020-07,,,,,,no market data,
+XC0009655157,USD,Gold (1/10 Feinunze) physisch,1,2020-07,2020-07,,,,,,no listing matches his prices,00674R.TW in USD: 0/1; 00674R.TW in TWD: 0/1

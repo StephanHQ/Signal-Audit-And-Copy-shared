@@ -1,0 +1,3858 @@
+{
+ "AT0000A1XML2": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "AU000000ANN9": {
+  "candidates": [
+   [
+    "ANN.AX",
+    "ASX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "AU000000AZJ1": {
+  "candidates": [
+   [
+    "AZJ.AX",
+    "ASX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "AU000000CUV3": {
+  "candidates": [
+   [
+    "CUV.AX",
+    "ASX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "BE0003816338": {
+  "candidates": [
+   [
+    "CMBT.BR",
+    "BRU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "BE0974293251": {
+  "candidates": [
+   [
+    "ABI.BR",
+    "BRU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "BMG210901242": {
+  "candidates": [
+   [
+    "0855.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "BMG667211046": {
+  "candidates": [
+   [
+    "NCLH",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "BRGGBRACNPR8": {
+  "candidates": [
+   [
+    "GGBR4.SA",
+    "SAO",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA07380N1042": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "CA11259V1067": {
+  "candidates": [
+   [
+    "BBUC.TO",
+    "TOR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA11284V1058": {
+  "candidates": [
+   [
+    "BEPC.TO",
+    "TOR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA13321L1085": {
+  "candidates": [
+   [
+    "CCO.TO",
+    "TOR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA14116K1075": {
+  "candidates": [
+   [
+    "NETZ.NE",
+    "NEO",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA14116K4046": {
+  "candidates": [
+   [
+    "OFSTF",
+    "OID",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA29250N1050": {
+  "candidates": [
+   [
+    "ENB.TO",
+    "TOR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA32076V1031": {
+  "candidates": [
+   [
+    "AG.TO",
+    "TOR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA3499151080": {
+  "candidates": [],
+  "from_ticker": "FVI.TO",
+  "retried": true
+ },
+ "CA38149A1093": {
+  "candidates": [],
+  "from_ticker": "XAU.TO",
+  "retried": true
+ },
+ "CA63010G1000": {
+  "candidates": [
+   [
+    "GRA.TO",
+    "TOR",
+    "EQUITY"
+   ],
+   [
+    "CA63010G1000.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA6979001089": {
+  "candidates": [
+   [
+    "PAAS.TO",
+    "TOR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA75624R1082": {
+  "candidates": [
+   [
+    "RECO.V",
+    "VAN",
+    "EQUITY"
+   ],
+   [
+    "CA75624R1082.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA7852461093": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "CA85210A1049": {
+  "candidates": [
+   [
+    "U-UN.TO",
+    "TOR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CA8787422044": {
+  "candidates": [
+   [
+    "TECK-B.TO",
+    "TOR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH0011178255": {
+  "candidates": [
+   [
+    "TXGN.SW",
+    "EBS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH0012005267": {
+  "candidates": [
+   [
+    "NOVN.SW",
+    "EBS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH0012032048": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "CH0023405456": {
+  "candidates": [
+   [
+    "AVOL.SW",
+    "EBS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH0024608827": {
+  "candidates": [
+   [
+    "PGHN.SW",
+    "EBS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH0027148649": {
+  "candidates": [
+   [
+    "SANN.SW",
+    "EBS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH0038863350": {
+  "candidates": [
+   [
+    "NESN.SW",
+    "EBS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH0126881561": {
+  "candidates": [
+   [
+    "SREN.SW",
+    "XSWX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH0183135992": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "CH0334081137": {
+  "candidates": [
+   [
+    "CRSP",
+    "NGM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH1243598427": {
+  "candidates": [
+   [
+    "SDZ.SW",
+    "EBS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CH1300646267": {
+  "candidates": [
+   [
+    "BG",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CNE100000221": {
+  "candidates": [
+   [
+    "0694.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CNE100000296": {
+  "candidates": [
+   [
+    "1211.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CNE1000007Z2": {
+  "candidates": [
+   [
+    "0390.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CNE100003F01": {
+  "candidates": [
+   [
+    "6185.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "CS0008418869": {
+  "candidates": [
+   [
+    "TABAK.PR",
+    "PRA",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0002635307": {
+  "candidates": [
+   [
+    "EXSA.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "DE0005140008": {
+  "candidates": [
+   [
+    "DBK.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0005190003": {
+  "candidates": [
+   [
+    "BMW.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "BMW.F",
+    "FRA",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0005439004": {
+  "candidates": [
+   [
+    "CON.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0005470306": {
+  "candidates": [
+   [
+    "EVD.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0005470405": {
+  "candidates": [
+   [
+    "LXS.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0005557508": {
+  "candidates": [
+   [
+    "DTE.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0005565204": {
+  "candidates": [
+   [
+    "DUE.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0005773303": {
+  "candidates": [
+   [
+    "FRA.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0005785604": {
+  "candidates": [],
+  "from_ticker": "FRE.DE",
+  "retried": true
+ },
+ "DE0005785802": {
+  "candidates": [
+   [
+    "FME.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0005933923": {
+  "candidates": [
+   [
+    "EXS3.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "DE0005933931": {
+  "candidates": [],
+  "from_ticker": "EXS1.DE",
+  "retried": true
+ },
+ "DE0006047004": {
+  "candidates": [
+   [
+    "HEI.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0006070006": {
+  "candidates": [
+   [
+    "HOT.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0006231004": {
+  "candidates": [
+   [
+    "IFX.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0006289309": {
+  "candidates": [
+   [
+    "EXX1.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "DE0006969603": {
+  "candidates": [
+   [
+    "PUM.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "PUM.F",
+    "FRA",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007010803": {
+  "candidates": [
+   [
+    "RAA.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007030009": {
+  "candidates": [
+   [
+    "RHM.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "RHM.F",
+    "FRA",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007037129": {
+  "candidates": [
+   [
+    "RWE.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007100000": {
+  "candidates": [
+   [
+    "MBG.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007164600": {
+  "candidates": [
+   [
+    "SAP.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007231334": {
+  "candidates": [
+   [
+    "SIX3.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007480204": {
+  "candidates": [
+   [
+    "DEQ.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007493991": {
+  "candidates": [
+   [
+    "SAX.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "SAX.F",
+    "FRA",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007664005": {
+  "candidates": [
+   [
+    "VOW.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0007856023": {
+  "candidates": [
+   [
+    "ZIL2.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "ZIL2.F",
+    "FRA",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0008402215": {
+  "candidates": [
+   [
+    "HNR1.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE0008430026": {
+  "candidates": [
+   [
+    "MUV2.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000A0D9PT0": {
+  "candidates": [
+   [
+    "MTX.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000A0F5UJ7": {
+  "candidates": [
+   [
+    "EXV1.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "DE000A0H08K7": {
+  "candidates": [
+   [
+    "EXH5.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "DE000A0H08Q4": {
+  "candidates": [
+   [
+    "EXV3.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "DE000A0KRJ10": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000A0KRJ85": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000A0KRJT2": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000A0KRJV8": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000A0N62G0": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000A0Q4R28": {
+  "candidates": [
+   [
+    "EXV5.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "DE000A0Q4R44": {
+  "candidates": [
+   [
+    "EXI5.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "DE000A0WMPJ6": {
+  "candidates": [
+   [
+    "AIXA.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000A14KEB5": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000A1X3XX4": {
+  "candidates": [
+   [
+    "BRNK.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000A2AAE06": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000A2N4H07": {
+  "candidates": [
+   [
+    "WEW.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000A2R4KF3": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000A2YN900": {
+  "candidates": [
+   [
+    "TMV.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "TMV.F",
+    "FRA",
+    "EQUITY"
+   ],
+   [
+    "DE000A2YN900.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000BASF111": {
+  "candidates": [
+   [
+    "BAS.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000CBK1001": {
+  "candidates": [
+   [
+    "CBK.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000DFJ5LV1": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000ENAG999": {
+  "candidates": [
+   [
+    "EOAN.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000GB5ZE26": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000GB9SBB9": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000GC0X0E2": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000KSAG888": {
+  "candidates": [
+   [
+    "SDF.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000PAT1AG3": {
+  "candidates": [
+   [
+    "PAT.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000PX36126": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000SC44RS7": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000SHL1006": {
+  "candidates": [
+   [
+    "SHL.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "SHL.F",
+    "FRA",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000TRAT0N7": {
+  "candidates": [
+   [
+    "8TRA.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "DE000TRAT0N7.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DE000TUAG000": {
+  "candidates": [],
+  "from_ticker": "TUI1.DE",
+  "retried": true
+ },
+ "DE000VF0ETH4": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000VP4HGU7": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "DE000ZAL1111": {
+  "candidates": [
+   [
+    "ZAL.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "DK0061539921": {
+  "candidates": [
+   [
+    "VWS.CO",
+    "CPH",
+    "EQUITY"
+   ],
+   [
+    "DK0061539921.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "ES0105066007": {
+  "candidates": [
+   [
+    "CLNX.MC",
+    "MCE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "FR0000121121": {
+  "candidates": [
+   [
+    "RF.PA",
+    "PAR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "FR0000121147": {
+  "candidates": [
+   [
+    "FRVIA.PA",
+    "PAR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "FR0000130577": {
+  "candidates": [
+   [
+    "PUB.PA",
+    "PAR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "FR0000131906": {
+  "candidates": [
+   [
+    "RNO.PA",
+    "PAR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "FR0010010827": {
+  "candidates": [
+   [
+    "FR0010010827.SG",
+    "STU",
+    "MUTUALFUND"
+   ],
+   [
+    "MIBX.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "FR0011726835": {
+  "candidates": [
+   [
+    "GTT.PA",
+    "PAR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "FR0013326246": {
+  "candidates": [
+   [
+    "URW.PA",
+    "PAR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB0000811801": {
+  "candidates": [
+   [
+    "BTRW.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB0000904986": {
+  "candidates": [
+   [
+    "BWY.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB0002875804": {
+  "candidates": [
+   [
+    "BATS.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB0004544929": {
+  "candidates": [
+   [
+    "IMB.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB0007099541": {
+  "candidates": [
+   [
+    "PRU.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB0007188757": {
+  "candidates": [
+   [
+    "RIO.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB0030927254": {
+  "candidates": [
+   [
+    "ASC.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB0031215220": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "GB00B0YG1K06": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "GB00B10RZP78": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "GB00B15FWH70": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "GB00B15KXQ89": {
+  "candidates": [
+   [
+    "COPA.L",
+    "LSE",
+    "EQUITY"
+   ],
+   [
+    "GB00B15KXQ89.SG",
+    "STU",
+    "MUTUALFUND"
+   ]
+  ]
+ },
+ "GB00B15KYL00": {
+  "candidates": [
+   [
+    "GB00B15KYL00.SG",
+    "STU",
+    "MUTUALFUND"
+   ],
+   [
+    "AIGG.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB00B3MBS747": {
+  "candidates": [
+   [
+    "OCDO.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB00B7KR2P84": {
+  "candidates": [
+   [
+    "EZJ.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB00BH4HKS39": {
+  "candidates": [
+   [
+    "VOD.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB00BMHVL512": {
+  "candidates": [
+   [
+    "KLAR",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB00BMT7GT62": {
+  "candidates": [
+   [
+    "MRX",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GB00BN7SWP63": {
+  "candidates": [
+   [
+    "GSK.L",
+    "LSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "GG00BPFJTF46": {
+  "candidates": [
+   [
+    "PSH.L",
+    "LSE",
+    "EQUITY"
+   ],
+   [
+    "GG00BPFJTF46.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "HK0941009539": {
+  "candidates": [
+   [
+    "0941.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "IE000S9YS762": {
+  "candidates": [
+   [
+    "LIN",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "IE00B1FZSF77": {
+  "candidates": [
+   [
+    "IUSP.AS",
+    "AMS",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00B3F81R35": {
+  "candidates": [
+   [
+    "IEAC.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00B40B8R38": {
+  "candidates": [
+   [
+    "2B7D.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00B4KBBD01": {
+  "candidates": [
+   [
+    "2B7A.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00B4PY7Y77": {
+  "candidates": [
+   [
+    "IS0R.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00B4WXJJ64": {
+  "candidates": [
+   [
+    "SEGA.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00B53SZB19": {
+  "candidates": [
+   [
+    "CSNDX.SW",
+    "EBS",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00B56GVS15": {
+  "candidates": [
+   [
+    "ALKS",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "IE00B5L8K969": {
+  "candidates": [
+   [
+    "CSEMAS.SW",
+    "EBS",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00B6R52036": {
+  "candidates": [
+   [
+    "IAUP.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00BD845X29": {
+  "candidates": [
+   [
+    "ADNT",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "IE00BJ38QD84": {
+  "candidates": [
+   [
+    "R2US.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00BJMZDW83": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "IE00BMWXKN31": {
+  "candidates": [
+   [
+    "HSTE.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00BQQP9F84": {
+  "candidates": [
+   [
+    "GDX.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00BQQP9G91": {
+  "candidates": [
+   [
+    "GDXJ.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00BSKRJZ44": {
+  "candidates": [
+   [
+    "IDTL.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00BSKRK281": {
+  "candidates": [
+   [
+    "IS06.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "IE00BTN1Y115": {
+  "candidates": [
+   [
+    "MDT",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "IE00BYTBXV33": {
+  "candidates": [
+   [
+    "RYA.IR",
+    "ISE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "IL0010824113": {
+  "candidates": [
+   [
+    "CHKP",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "IL0011407140": {
+  "candidates": [
+   [
+    "URGN",
+    "NGM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "IT0000062072": {
+  "candidates": [
+   [
+    "G.MI",
+    "MIL",
+    "EQUITY"
+   ]
+  ]
+ },
+ "IT0001078911": {
+  "candidates": [
+   [
+    "IP.MI",
+    "MIL",
+    "EQUITY"
+   ]
+  ]
+ },
+ "JE00B1VS2W53": {
+  "candidates": [
+   [
+    "JE00B1VS2W53.SG",
+    "STU",
+    "MUTUALFUND"
+   ],
+   [
+    "1674.T",
+    "JPX",
+    "ETF"
+   ]
+  ]
+ },
+ "JE00B1VS3333": {
+  "candidates": [
+   [
+    "PHAG.L",
+    "LSE",
+    "EQUITY"
+   ],
+   [
+    "JE00B1VS3333.SG",
+    "STU",
+    "MUTUALFUND"
+   ],
+   [
+    "1673.T",
+    "JPX",
+    "ETF"
+   ]
+  ]
+ },
+ "JE00B3DCF752": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "JE00B588CD74": {
+  "candidates": [
+   [
+    "SGBX.L",
+    "LSE",
+    "EQUITY"
+   ],
+   [
+    "JE00B588CD74.SG",
+    "STU",
+    "MUTUALFUND"
+   ]
+  ]
+ },
+ "JP3304200003": {
+  "candidates": [
+   [
+    "6301.T",
+    "JPX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "JP3306030002": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "JP3313000006": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "JP3354100004": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "JP3463000004": {
+  "candidates": [
+   [
+    "4502.T",
+    "JPX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "JP3633400001": {
+  "candidates": [
+   [
+    "7203.T",
+    "JPX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "JP3672400003": {
+  "candidates": [
+   [
+    "7201.T",
+    "JPX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "JP3756600007": {
+  "candidates": [
+   [
+    "7974.T",
+    "JPX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "JP3814800003": {
+  "candidates": [
+   [
+    "7270.T",
+    "JPX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "JP3830800003": {
+  "candidates": [
+   [
+    "5108.T",
+    "JPX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "JP3836750004": {
+  "candidates": [
+   [
+    "4587.T",
+    "JPX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KR7005930003": {
+  "candidates": [
+   [
+    "005930.KS",
+    "KSC",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG017191142": {
+  "candidates": [
+   [
+    "9988.HK",
+    "HKG",
+    "EQUITY"
+   ],
+   [
+    "KYG017191142.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG070341048": {
+  "candidates": [
+   [
+    "9888.HK",
+    "HKG",
+    "EQUITY"
+   ],
+   [
+    "KYG070341048.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG2119W1069": {
+  "candidates": [
+   [
+    "EGRNF",
+    "PNK",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG3224K1022": {
+  "candidates": [
+   [
+    "6666.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG371091086": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "KYG393871085": {
+  "candidates": [
+   [
+    "GFS",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG4412G1010": {
+  "candidates": [
+   [
+    "HLF",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG8208B1014": {
+  "candidates": [
+   [
+    "9618.HK",
+    "HKG",
+    "EQUITY"
+   ],
+   [
+    "KYG8208B1014.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG875721634": {
+  "candidates": [
+   [
+    "0700.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG981491007": {
+  "candidates": [
+   [
+    "1128.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "KYG9830T1067": {
+  "candidates": [
+   [
+    "1810.HK",
+    "HKG",
+    "EQUITY"
+   ]
+  ]
+ },
+ "LR0008862868": {
+  "candidates": [
+   [
+    "RCL",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "LU0061462528": {
+  "candidates": [
+   [
+    "RRTL.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "LU0249326488": {
+  "candidates": [
+   [
+    "MRIC.SW",
+    "EBS",
+    "ETF"
+   ]
+  ]
+ },
+ "LU0322252924": {
+  "candidates": [
+   [
+    "XFVT.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "LU0322253906": {
+  "candidates": [
+   [
+    "XXSC.DE",
+    "GER",
+    "ETF"
+   ]
+  ]
+ },
+ "LU0603942888": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "LU0779800910": {
+  "candidates": [
+   [
+    "XCHA.L",
+    "LSE",
+    "ETF"
+   ]
+  ]
+ },
+ "LU1250154413": {
+  "candidates": [
+   [
+    "ADJ.DE",
+    "GER",
+    "EQUITY"
+   ]
+  ]
+ },
+ "LU1598757687": {
+  "candidates": [
+   [
+    "MT.AS",
+    "AMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "LU2010095458": {
+  "candidates": [
+   [
+    "GFG.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "LU2010095458.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "MT0000580101": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "NL0000009165": {
+  "candidates": [
+   [
+    "HEIA.AS",
+    "AMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "NL0000235190": {
+  "candidates": [
+   [
+    "AIR.PA",
+    "PAR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "NL0006294274": {
+  "candidates": [
+   [
+    "ENX.PA",
+    "PAR",
+    "EQUITY"
+   ]
+  ]
+ },
+ "NL0011585146": {
+  "candidates": [
+   [
+    "RACE.MI",
+    "MIL",
+    "EQUITY"
+   ]
+  ]
+ },
+ "NL00150001Q9": {
+  "candidates": [
+   [
+    "STLAM.MI",
+    "MIL",
+    "EQUITY"
+   ],
+   [
+    "NL00150001Q9.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "NL0015000IY2": {
+  "candidates": [
+   [
+    "UMG.AS",
+    "AMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "NL0015436031": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "NO0003054108": {
+  "candidates": [
+   [
+    "MOWI.OL",
+    "OSL",
+    "EQUITY"
+   ]
+  ]
+ },
+ "NO0012470089": {
+  "candidates": [
+   [
+    "TOM.OL",
+    "OSL",
+    "EQUITY"
+   ]
+  ]
+ },
+ "PLOPTTC00011": {
+  "candidates": [
+   [
+    "CDR.WA",
+    "WSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "RU0009062285": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "SE0000106270": {
+  "candidates": [
+   [
+    "HM-B.ST",
+    "STO",
+    "EQUITY"
+   ]
+  ]
+ },
+ "SE0000170375": {
+  "candidates": [
+   [
+    "HUFV-A.ST",
+    "STO",
+    "EQUITY"
+   ]
+  ]
+ },
+ "SE0000862997": {
+  "candidates": [
+   [
+    "BILL.ST",
+    "STO",
+    "EQUITY"
+   ]
+  ]
+ },
+ "SE0007100581": {
+  "candidates": [
+   [
+    "ASSA-B.ST",
+    "STO",
+    "EQUITY"
+   ]
+  ]
+ },
+ "SE0011614445": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "SE0012454379": {
+  "candidates": [
+   [
+    "BETS-B.ST",
+    "STO",
+    "EQUITY"
+   ]
+  ]
+ },
+ "SE0012673267": {
+  "candidates": [
+   [
+    "EVO.ST",
+    "STO",
+    "EQUITY"
+   ]
+  ]
+ },
+ "SE0015961909": {
+  "candidates": [
+   [
+    "HEXA-B.ST",
+    "OSTO",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US0008991046": {
+  "candidates": [
+   [
+    "ADMA",
+    "NGM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US0010551028": {
+  "candidates": [
+   [
+    "AFL",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US00165C1045": {
+  "candidates": [],
+  "from_ticker": "AMC",
+  "retried": true
+ },
+ "US00287Y1091": {
+  "candidates": [
+   [
+    "ABBV",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US00724F1012": {
+  "candidates": [
+   [
+    "ADBE",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US0080731088": {
+  "candidates": [
+   [
+    "AVAV",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US00827B1061": {
+  "candidates": [
+   [
+    "AFRM",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US01609W1027": {
+  "candidates": [
+   [
+    "BABA",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US01749D1054": {
+  "candidates": [
+   [
+    "ALGM",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US02079K3059": {
+  "candidates": [],
+  "from_ticker": "GOOGL",
+  "retried": true
+ },
+ "US02081G2012": {
+  "candidates": [
+   [
+    "ATEC",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US02209S1033": {
+  "candidates": [
+   [
+    "MO",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US0231351067": {
+  "candidates": [
+   [
+    "AMZN",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US02376R1023": {
+  "candidates": [
+   [
+    "AAL",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US03073E1055": {
+  "candidates": [
+   [
+    "COR",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US03782L1017": {
+  "candidates": [
+   [
+    "APPN",
+    "NGM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US0378331005": {
+  "candidates": [
+   [
+    "AAPL",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US0382221051": {
+  "candidates": [
+   [
+    "AMAT",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US0394831020": {
+  "candidates": [
+   [
+    "ADM",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US03969K1088": {
+  "candidates": [
+   [
+    "ARQT",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US03990B1017": {
+  "candidates": [
+   [
+    "ARES",
+    "NYQ",
+    "EQUITY"
+   ],
+   [
+    "US03990B1017.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US0537741052": {
+  "candidates": [
+   [
+    "CAR",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US05464T1043": {
+  "candidates": [
+   [
+    "AXSM",
+    "NGM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US05545E2090": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US0567521085": {
+  "candidates": [
+   [
+    "B1C.DU",
+    "DUS",
+    "EQUITY"
+   ],
+   [
+    "B1C.HA",
+    "HAN",
+    "EQUITY"
+   ],
+   [
+    "B1C.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US0605051046": {
+  "candidates": [
+   [
+    "BAC",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US06417N1037": {
+  "candidates": [
+   [
+    "OZK",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US06746P6218": {
+  "candidates": [
+   [
+    "VXX",
+    "BTS",
+    "ETF"
+   ]
+  ]
+ },
+ "US07160F1075": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US07373V1052": {
+  "candidates": [
+   [
+    "BEAM",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US09058V1035": {
+  "candidates": [
+   [
+    "BCRX",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US09061G1013": {
+  "candidates": [
+   [
+    "BMRN",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US09075V1026": {
+  "candidates": [
+   [
+    "22UA.DE",
+    "GER",
+    "EQUITY"
+   ],
+   [
+    "US09075V1026.SG",
+    "STU",
+    "EQUITY"
+   ],
+   [
+    "22UA.MU",
+    "MUN",
+    "EQUITY"
+   ],
+   [
+    "22UA.HM",
+    "HAM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US09255R2022": {
+  "candidates": [
+   [
+    "DSU",
+    "NYSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US09857L1089": {
+  "candidates": [
+   [
+    "BKNG",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1011211018": {
+  "candidates": [
+   [
+    "BXP",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1101221083": {
+  "candidates": [
+   [
+    "BMY",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US11135F1012": {
+  "candidates": [
+   [
+    "AVGO",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US12008R1077": {
+  "candidates": [
+   [
+    "BLDR",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US12468P1049": {
+  "candidates": [
+   [
+    "AI",
+    "NYQ",
+    "EQUITY"
+   ],
+   [
+    "US12468P1049.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1252691001": {
+  "candidates": [
+   [
+    "CF",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US12769G1004": {
+  "candidates": [
+   [
+    "CZR",
+    "NMS",
+    "EQUITY"
+   ],
+   [
+    "US12769G1004.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US13462K1097": {
+  "candidates": [
+   [
+    "CWH",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1431301027": {
+  "candidates": [
+   [
+    "KMX",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1468691027": {
+  "candidates": [
+   [
+    "CVNA",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US14875P2065": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US1501851067": {
+  "candidates": [
+   [
+    "FUN",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US15677J1088": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US161175BS22": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US16119P1084": {
+  "candidates": [
+   [
+    "CHTR",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1630721017": {
+  "candidates": [
+   [
+    "CAKE",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1638511089": {
+  "candidates": [
+   [
+    "CC",
+    "NYSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1729674242": {
+  "candidates": [
+   [
+    "C",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1746101054": {
+  "candidates": [
+   [
+    "CFG",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1890541097": {
+  "candidates": [
+   [
+    "CLX",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US1912161007": {
+  "candidates": [
+   [
+    "KO",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US19260Q1076": {
+  "candidates": [
+   [
+    "COIN",
+    "NMS",
+    "EQUITY"
+   ],
+   [
+    "US19260Q1076.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2105021008": {
+  "candidates": [
+   [
+    "CPSS",
+    "NGM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US21871N1019": {
+  "candidates": [
+   [
+    "CXW",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2253101016": {
+  "candidates": [
+   [
+    "CACC",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2298991090": {
+  "candidates": [
+   [
+    "CFR",
+    "TEX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2435371073": {
+  "candidates": [
+   [
+    "DECK",
+    "NYSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2441991054": {
+  "candidates": [
+   [
+    "DE",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2473617023": {
+  "candidates": [
+   [
+    "DAL",
+    "NYSE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2546871060": {
+  "candidates": [
+   [
+    "DIS",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2561631068": {
+  "candidates": [
+   [
+    "DOCU",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2567461080": {
+  "candidates": [
+   [
+    "DLTR",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US25809K1051": {
+  "candidates": [
+   [
+    "DASH",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US25960P1093": {
+  "candidates": [
+   [
+    "DEI",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US26210C1045": {
+  "candidates": [
+   [
+    "DBX",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US26603R1068": {
+  "candidates": [
+   [
+    "DUOL",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US26701L1008": {
+  "candidates": [
+   [
+    "BROS",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2674751019": {
+  "candidates": [
+   [
+    "DY",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US26856L1035": {
+  "candidates": [
+   [
+    "ELF",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US28176E1082": {
+  "candidates": [
+   [
+    "EW",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US28238P1093": {
+  "candidates": [
+   [
+    "EHTH",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US2855121099": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US29273V1008": {
+  "candidates": [
+   [
+    "ET",
+    "TEX",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US29786A1060": {
+  "candidates": [
+   [
+    "ETSY",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US29975E1091": {
+  "candidates": [],
+  "from_ticker": "EB",
+  "retried": true
+ },
+ "US30063P1057": {
+  "candidates": [],
+  "from_ticker": "EXAS",
+  "retried": true
+ },
+ "US30303M1027": {
+  "candidates": [
+   [
+    "META",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US3032501047": {
+  "candidates": [
+   [
+    "FICO",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US3134003017": {
+  "candidates": [
+   [
+    "FMCC",
+    "OQB",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US3135861090": {
+  "candidates": [
+   [
+    "FNMA",
+    "OQB",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US3167731005": {
+  "candidates": [
+   [
+    "FITB",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US3453708600": {
+  "candidates": [
+   [
+    "F",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US36162J1060": {
+  "candidates": [
+   [
+    "GEO",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US36257Y1091": {
+  "candidates": [
+   [
+    "US36257Y1091.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US36467W1099": {
+  "candidates": [
+   [
+    "GME",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US3682872078": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US3737371050": {
+  "candidates": [
+   [
+    "GGB",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US37954A2042": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US38141G1040": {
+  "candidates": [
+   [
+    "GS",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US3825501014": {
+  "candidates": [
+   [
+    "GT",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US4180561072": {
+  "candidates": [
+   [
+    "HAS",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US42250P1030": {
+  "candidates": [
+   [
+    "DOC",
+    "NYQ",
+    "EQUITY"
+   ],
+   [
+    "US42250P1030.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US42809H1077": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US43283X1054": {
+  "candidates": [
+   [
+    "HGV",
+    "NYQ",
+    "EQUITY"
+   ],
+   [
+    "US43283X1054.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US4370761029": {
+  "candidates": [
+   [
+    "HD",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US4485791028": {
+  "candidates": [
+   [
+    "H",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US4581401001": {
+  "candidates": [
+   [
+    "INTC",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US4595061015": {
+  "candidates": [
+   [
+    "IFF",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US4601461035": {
+  "candidates": [
+   [
+    "IP",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US46284V1017": {
+  "candidates": [
+   [
+    "IRM",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US4642875235": {
+  "candidates": [
+   [
+    "SOXX",
+    "NGM",
+    "ETF"
+   ]
+  ]
+ },
+ "US4642875565": {
+  "candidates": [
+   [
+    "IBB",
+    "NGM",
+    "ETF"
+   ]
+  ]
+ },
+ "US4642887784": {
+  "candidates": [
+   [
+    "IAT",
+    "PCX",
+    "ETF"
+   ]
+  ]
+ },
+ "US46625H1005": {
+  "candidates": [
+   [
+    "JPM",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US47233W1099": {
+  "candidates": [
+   [
+    "JEF",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US4771431016": {
+  "candidates": [
+   [
+    "JBLU",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US4781601046": {
+  "candidates": [
+   [
+    "JNJ",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US48273U1025": {
+  "candidates": [
+   [
+    "LRN",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US48581R2058": {
+  "candidates": [
+   [
+    "KSPI",
+    "NMS",
+    "EQUITY"
+   ],
+   [
+    "US48581R2058.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US49427F1084": {
+  "candidates": [
+   [
+    "KRC",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5007541064": {
+  "candidates": [
+   [
+    "KHC",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US50077B2079": {
+  "candidates": [
+   [
+    "KTOS",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US50101L1061": {
+  "candidates": [
+   [
+    "DNUT",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US50127T1097": {
+  "candidates": [
+   [
+    "KURA",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5178341070": {
+  "candidates": [
+   [
+    "LVS",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5184391044": {
+  "candidates": [
+   [
+    "EL",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US53956W3007": {
+  "candidates": [
+   [
+    "1LOA.F",
+    "FRA",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5398301094": {
+  "candidates": [
+   [
+    "LMT",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US54405Q1004": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US5529531015": {
+  "candidates": [
+   [
+    "MGM",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5543821012": {
+  "candidates": [
+   [
+    "MAC",
+    "NYQ",
+    "EQUITY"
+   ],
+   [
+    "US5543821012.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5590801065": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US57636Q1040": {
+  "candidates": [
+   [
+    "MA",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5770811025": {
+  "candidates": [
+   [
+    "MAT",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5770961002": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US5801351017": {
+  "candidates": [
+   [
+    "MCD",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US58463J3041": {
+  "candidates": [
+   [
+    "MPT",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US58733R1023": {
+  "candidates": [
+   [
+    "MELI",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US58933Y1055": {
+  "candidates": [
+   [
+    "MRK",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5904791358": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US5949181045": {
+  "candidates": [
+   [
+    "MSFT",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US5950171042": {
+  "candidates": [
+   [
+    "MCHP",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US60770K1079": {
+  "candidates": [
+   [
+    "MRNA",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US60786M1053": {
+  "candidates": [
+   [
+    "MC",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US6092071058": {
+  "candidates": [
+   [
+    "MDLZ",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US6311031081": {
+  "candidates": [
+   [
+    "NDAQ",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US63253R2013": {
+  "candidates": [
+   [
+    "KAP.IL",
+    "IOB",
+    "EQUITY"
+   ],
+   [
+    "0ZQ.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US64031N1081": {
+  "candidates": [
+   [
+    "NNI",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US6516391066": {
+  "candidates": [
+   [
+    "NEM",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US6541061031": {
+  "candidates": [
+   [
+    "NKE",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US66987V1098": {
+  "candidates": [
+   [
+    "NVS",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US67066G1040": {
+  "candidates": [
+   [
+    "NVDA",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US67073B1061": {
+  "candidates": [
+   [
+    "JPC",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US67075A1060": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US67421J1088": {
+  "candidates": [],
+  "from_ticker": "OTLY",
+  "retried": true
+ },
+ "US6819361006": {
+  "candidates": [
+   [
+    "OHI",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US68389X1054": {
+  "candidates": [
+   [
+    "ORCL",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US69608A1088": {
+  "candidates": [
+   [
+    "PLTR",
+    "NMS",
+    "EQUITY"
+   ],
+   [
+    "US69608A1088.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US70450Y1038": {
+  "candidates": [
+   [
+    "PYPL",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US70614W1009": {
+  "candidates": [
+   [
+    "PTON",
+    "NMS",
+    "EQUITY"
+   ],
+   [
+    "US70614W1009.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US7075691094": {
+  "candidates": [
+   [
+    "PENN",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US70975L1070": {
+  "candidates": [
+   [
+    "PEN",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US71531R1095": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US7170811035": {
+  "candidates": [
+   [
+    "PFE",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US71943U1043": {
+  "candidates": [],
+  "from_ticker": "DOC",
+  "retried": true
+ },
+ "US7223041028": {
+  "candidates": [
+   [
+    "9PDA.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US72703H1014": {
+  "candidates": [
+   [
+    "PLNT",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US73181M1172": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US73181P1021": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US7427181091": {
+  "candidates": [
+   [
+    "PG",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US74276R1023": {
+  "candidates": [
+   [
+    "PRVA",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US7443201022": {
+  "candidates": [
+   [
+    "PRU",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US74623V1035": {
+  "candidates": [
+   [
+    "PCT",
+    "NCM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US74640Y1064": {
+  "candidates": [
+   [
+    "PRPL",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US74934Q1085": {
+  "candidates": [
+   [
+    "RICK",
+    "NGM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US7551115071": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US75513E1010": {
+  "candidates": [
+   [
+    "RTX",
+    "NYQ",
+    "EQUITY"
+   ],
+   [
+    "US75513E1010.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US75689M1018": {
+  "candidates": [
+   [
+    "RRGB",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US75734B1008": {
+  "candidates": [
+   [
+    "RDDT",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US7710491033": {
+  "candidates": [
+   [
+    "RBLX",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US77311W1018": {
+  "candidates": [
+   [
+    "RKT",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US7782961038": {
+  "candidates": [
+   [
+    "ROST",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US78440X1019": {
+  "candidates": [
+   [
+    "SLG",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US78573L1061": {
+  "candidates": [
+   [
+    "SBRA",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US7901481009": {
+  "candidates": [
+   [
+    "JOE",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US8036071004": {
+  "candidates": [
+   [
+    "SRPT",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US81282V1008": {
+  "candidates": [
+   [
+    "PRKS",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US8288061091": {
+  "candidates": [
+   [
+    "SPG",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US8447411088": {
+  "candidates": [
+   [
+    "LUV",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US8485741099": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US85208M1027": {
+  "candidates": [
+   [
+    "SFM",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US8552441094": {
+  "candidates": [
+   [
+    "SBUX",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US87650L1035": {
+  "candidates": [
+   [
+    "TARS",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US88160R1014": {
+  "candidates": [
+   [
+    "TSLA",
+    "NAS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US8835561023": {
+  "candidates": [
+   [
+    "TMO",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US8894781033": {
+  "candidates": [
+   [
+    "TOL",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US89055F1030": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US89422G1076": {
+  "candidates": [
+   [
+    "TVTX",
+    "NGM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US8982021060": {
+  "candidates": [
+   [
+    "TRUP",
+    "NGM",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US90214J1016": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US9024941034": {
+  "candidates": [
+   [
+    "TSN",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US90384S3031": {
+  "candidates": [
+   [
+    "ULTA",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US9099071071": {
+  "candidates": [
+   [
+    "UBSI",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US9100471096": {
+  "candidates": [
+   [
+    "UAL",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US9197941076": {
+  "candidates": [
+   [
+    "VLY",
+    "NMS",
+    "EQUITY"
+   ],
+   [
+    "US9197941076.SG",
+    "STU",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US92343V1044": {
+  "candidates": [
+   [
+    "VZ",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US92826C8394": {
+  "candidates": [
+   [
+    "V",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US92839U2069": {
+  "candidates": [
+   [
+    "VC",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US9286611077": {
+  "candidates": [
+   [
+    "VNRX",
+    "ASE",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US9290421091": {
+  "candidates": [
+   [
+    "VNO",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US94106L1098": {
+  "candidates": [
+   [
+    "WM",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US94419L1017": {
+  "candidates": [
+   [
+    "W",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US9497461015": {
+  "candidates": [
+   [
+    "WFC",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US9741551033": {
+  "candidates": [
+   [
+    "WING",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US98138J2069": {
+  "candidates": [],
+  "from_ticker": "WKHS",
+  "retried": true
+ },
+ "US98156Q1085": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "US9831341071": {
+  "candidates": [
+   [
+    "WYNN",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US9897011071": {
+  "candidates": [
+   [
+    "ZION",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "US98980L1017": {
+  "candidates": [
+   [
+    "ZM",
+    "NMS",
+    "EQUITY"
+   ]
+  ]
+ },
+ "USY384721251": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "VGG1890L1076": {
+  "candidates": [
+   [
+    "CPRI",
+    "NYQ",
+    "EQUITY"
+   ]
+  ]
+ },
+ "XC0009653103": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ },
+ "XC0009655157": {
+  "candidates": [],
+  "from_ticker": "",
+  "retried": true
+ }
+}

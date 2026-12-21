@@ -1,0 +1,15 @@
+# Private repository for its owner (18 Dec 2026). From data/ only the track record (data/homm/derived/) and the
+# price cache (data/prices/) go to git. Never: the provider's own material (data/homm/raw, the issues and posts),
+# the login (.env, the browser profile with its cookies, the course link), Yahoo's session cache, temporary files.
+data/*
+!data/prices/
+data/prices/yfinance-cache/
+!data/homm/
+data/homm/*
+!data/homm/derived/
+*.pdf
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.duckdb

@@ -1,0 +1,7 @@
+# Python 3.14. yfinance stays at 1.6.0: with 1.8.0, or with curl_cffi on Python 3.15, price requests failed here.
+pandas==3.1.2
+yfinance==1.6.0
+curl_cffi==0.17.1
+pymupdf==2.2
+playwright==1.66.0
+pytest==9.2.0
